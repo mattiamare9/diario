@@ -1,0 +1,393 @@
+﻿Diario del giorno - Istruzioni
+Revisione: 31 2026-11-14T12:22
+ACCORDO DI RISERVATEZZA (non disclosure agreement) che si applica dall'apertura di questo software.
+Copyright © SAFETIA SRL. Tutti i diritti riservati. È vietata la copia e la riproduzione dei contenuti e immagini in qualsiasi forma.
+
+AVVIO
+1. Cartella del programma: D:\T1 Dropbox\DOC-SA\Z_AI_ADEMPIMENTI\ATTIVITA' REPORT TECNICO
+   File: "SAFETIA Diario del giorno.exe", "SAFETIA Diario del giorno rev.xx ....ps1" e,
+   come avvio di riserva, "Avvia SAFETIA Diario del giorno.bat".
+2. Doppio clic su "SAFETIA Diario del giorno.exe". Nessuna installazione: usa solo PowerShell e .NET già presenti in Windows.
+   L'eseguibile avvia sempre la revisione più recente presente nella cartella; il suo nome non cambia mai.
+3. Primo avvio: "Inserisci Cognome e Nome", destinatari delle mail (report e
+   segnalazioni), casella di Outlook per l'invio,
+   icona sul desktop, avvio automatico con Windows, cartella "Diario del giorno" sul desktop.
+4. Barra delle applicazioni: tasto destro sull'icona del desktop > Aggiungi alla barra delle applicazioni.
+5. All'apertura la tabella è coperta da una tendina "Clicca qui per vedere la tabella delle attività" con
+   l'informativa: il clic conferma la lettura e mostra la tabella:
+   "Questo software non è installato nel pc e non comunica alcun dato al di fuori di questo PC. Solo dopo aver
+   verificato il report del lavoro del giorno potrai inviare la mail con il report con ciò che desideri venga inviato.
+   Questo software non è programmato per inviare dati all'esterno a meno che non venga manomesso."
+   Ogni conferma è registrata con data e ora in %LOCALAPPDATA%\SAFETIA\AssistenteAttivita\conferme_lettura.csv
+
+NOVITA' REV.31
+- Al ritorno al PC una sola scheda per assenza: i pezzi vicini (meno di 5 minuti) si uniscono; se la scheda è già
+  aperta si allunga; un intervallo già chiesto non viene richiesto.
+- Con "Pausa" (già scelta) la scheda mostra solo i tasti: "Registra" la chiude e il tempo resta pausa. Cliente,
+  descrizione e priorità compaiono solo scegliendo un'altra attività.
+
+NOVITA' REV.30
+- Più veloce: righe ad altezza fissa (niente ricalcolo a ogni aggiornamento), finestra controllata ogni 10 secondi,
+  calcoli del report ridotti, contatore ogni 5 secondi, schema per cliente ridisegnato solo se cambia.
+- La parola "Assistenza" diventa "Diario" (SOSPENDI DIARIO / AVVIA DIARIO, Spegni Diario, menu Diario).
+- Colonne: Tempo previsto HH:MM, Tempo consuntivo HH:MM, Orario inizio HH:MM, Orario fine HH:MM; tolta "Attività svolta"
+  (vale il tasto del tipo scelto). Selezione di più righe trascinando il mouse: "Elimina riga" le elimina tutte.
+- Aggiungi / Pianifica: niente "Descrizione"; si possono scegliere più tasti (avviso "Se possibile sarebbe meglio
+  dividere le attività"); priorità selezionata leggibile (segno di spunta).
+- Ore sovrapposte: "Aggiungi comunque" (vale quello scritto, le altre si riducono), "Modifica gli orari", "Annulla".
+- "Seleziona le attività personali" diventa "Deseleziona" dopo il clic.
+- "Cambia giorno": calendario (giorni con attività in grassetto); avviso se il Diario è già stato inviato, ma si può
+  inviare di nuovo (avviso anche nella domanda di invio).
+- "Invio e-mail solo attività selezionate" (nuovo nome).
+- "Copia nel calendario Outlook": attività di almeno 1 ora = un appuntamento ciascuna; quelle più brevi in un unico
+  appuntamento dalle 18:00 alle 18:30; categoria "Diario del giorno"; nessun doppione se ripetuto.
+- Palette: si sposta trascinando la barra in alto "Diario attivo / in pausa" (i tasti non si attivano più).
+- Telefonate: la scheda compare sempre al tasto FINE; tasto "Non registrare, sarà segnata come pausa"; se è aperto
+  un programma che mostra chi chiama (es. ChiChiama) il nome viene proposto da solo.
+
+NOVITA' REV.29
+- Durata centrata nella cella (in altezza e larghezza); orari, priorità e spunte centrati.
+- Carattere Segoe UI con ClearType (Arial Narrow risultava seghettato).
+- "Elimina riga" elimina tutte le righe selezionate (prima l'aggiornamento automatico perdeva la selezione).
+  Durante una selezione di più righe la tabella non si aggiorna da sola.
+- Tendina sopra la tabella: un clic la toglie (conferma dell'informativa) e mostra le righe.
+
+NOVITA' REV.28 - "DIARIO DEL GIORNO"
+- Nuovo nome: "SAFETIA Diario del giorno" (eseguibile, file, finestra, cartella "Diario del giorno" sul desktop,
+  palette "Diario attivo" / "Diario in pausa", mail "Segnalazione per migliorare Diario del giorno").
+  Al primo avvio la vecchia "Assistente attività del giorno" viene chiusa e i suoi file vanno in Superati;
+  la cartella "Assistente attività" del desktop diventa "Diario del giorno".
+- Testo nitido (prima Windows ingrandiva le finestre e le sgranava) e carattere Arial Narrow; finestre più piccole.
+- Intestazioni della tabella su due righe, non più tagliate; colonna "Ora fine" tolta; intestazioni corte
+  (Durata, Tempo previsto, Safetia).
+- Un solo tasto "Aggiungi / Pianifica": con gli orari = attività svolta (anche a PC spento); senza orari =
+  attività pianificata (in alto). Accanto: "Collega a pianificata". Tolti "Pianifica attività", "Fatta / da fare",
+  "Apri cartella" (resta "Sfoglia cartella"; Apri cartella è nel menu File).
+- Le aziende scritte vengono ricordate e suggerite durante la scrittura (finestre e cella Ragione sociale).
+- Attività pianificate sempre in alto, attività rilevate in basso; le rilevate dello stesso cliente si collegano da
+  sole alla pianificata ("Collegata (auto)") e ne formano il tempo consuntivo.
+- Il tipo di attività scelto per una pianificata compare nella sua riga.
+- "Riporta a domani": le attività si ritrovano in alto aprendo il programma il giorno dopo.
+
+NOVITA' REV.27
+- Report compatto come i diari inviati per mail: al massimo 20 righe di attività al giorno (modificabile in
+  Impostazioni > Righe di attività al giorno). Le righe rilevate dal PC vicine con lo stesso cliente si uniscono e
+  quelle brevi confluiscono nella vicina; righe inserite o corrette, pause e attività personali restano separate.
+  Il totale della giornata non cambia.
+- Ragioni sociali più affidabili: "ss", "sas", "spa", "snc" minuscoli senza punti non sono più forme societarie
+  (es. "ss caricando"); scartati nomi generici come "errore" o "personale".
+- Tabella sempre visibile: l'informativa è una striscia sopra la tabella; accordo e copyright in menu ? > Informazioni.
+- Tasti più piccoli su una riga; tolti dalla barra "Esporta in Excel", "Salva con nome" (menu File) e "Legenda
+  tasti" (menu ? o F1).
+- File generati chiamati "Diario...": "Diario del giorno AAAA-MM-GG Nome (esportato ...).xlsx",
+  "Diario - registro.xlsx"; oggetto mail "AAAA-MM-GG Diario del giorno - Nome".
+
+NOVITA' REV.26
+- "Vedi bozza e-mail e poi invia": le attività che sembrano personali compaiono in una finestra con le righe
+  spuntabili e già spuntate, e i tasti "Modifica testi" (torna alla tabella per modificare le righe selezionate)
+  ed "Elimina e poi invia" (elimina le spuntate, considera lavoro le altre e prosegue con la bozza).
+
+NOVITA' REV.25
+- AVVIA DIARIO (e all'avvio se serve) propone solo 3 tasti:
+  1. Ricomincia da dove aveva sospeso - stesso giorno di lavoro;
+  2. E' un nuovo giorno di lavoro - invia le attività non ancora inviate (dopo la conferma dell'informativa si
+     prepara la mail);
+  3. E' un nuovo giorno di lavoro - cancella le attività già inviate e riparti da tabella vuota (con data e ora
+     di invio; disattivato se non sono state inviate).
+- Tasti SOSPENDI DIARIO / AVVIA DIARIO più grandi; la parola "Monitoraggio" diventa "Assistenza".
+- Palette: scritta "Assistenza attiva" con tasti verdi, "Assistenza in pausa" con tasti grigi; rossi se premuti.
+- Nuova colonna "Scegli" a sinistra e tasto "Invia attività scelte (gestionale Eduplanweb)": oggetto
+  "Invio attività svolte da inserire a gestionale Eduplanweb del AAAA-MM-GG dalle ore HH:MM alle ore HH:MM".
+- Mail con tabelle regolari (una riga per attività, data, orari, durata in minuti) e lo stesso contenuto come
+  testo con campi separati da ; (rileggibile anche da un programma).
+- Meno consumo del PC: tabella ricostruita al massimo ogni 15 secondi, contatore ogni 2 secondi, lettura dello
+  schermo solo per finestre aperte da almeno 15 secondi e al massimo una al minuto (immagine ridotta),
+  documenti Word/Excel letti una sola volta per finestra, palette ridisegnata solo quando cambia.
+
+NOVITA' REV.24
+- La palette non si porta più sopra a tutto: i riquadri che si aprono dall'orologio (icone nascoste, notifiche)
+  restano sopra di essa.
+- Attività personali (posta personale, siti non pertinenti, pratiche personali) sempre evidenziate in ROSSO;
+  tasto "Seleziona le attività personali" per selezionarle e poi eliminarle o approvarle.
+- SOSPENDI DIARIO con quadrato (rosso), AVVIA DIARIO con triangolo play (verde).
+- In alto: "Spegni app assistenza" (chiede conferma; i dati nella tabella non si azzerano) e "Reset dati"
+  (due conferme; cancella dal report le attività del giorno visualizzato; Excel esportati e registro restano).
+
+NOVITA' REV.23
+- Tabella molto più veloce (colori e caratteri calcolati una volta per riga); risolto l'errore all'avvio
+  "Impossibile archiviare System.Drawing.Bitmap nella colonna Icona" (icone ora disegnate).
+- Ora inizio e ora fine in HH:MM; durata con HH:MM in grassetto e secondi normali; colonne più strette;
+  "Rilevato dal PC" più larga con carattere piccolo; "Documenti finiti" diventa "Miei appunti".
+- Icone colorate (per gruppo di attività); tasti larghi quanto il testo.
+- Giorno e inizio-fine giornata nella barra arancione accanto all'ora; riquadro della ragione sociale in corso verde.
+- Palette metà dimensioni, tasti grigi con icona arancione, rossi quando attivi; "Apri app" diventa "Chiudi app";
+  la palette si sposta trascinandola e ricorda la posizione.
+- Tolto il tasto "In capo a Safetia" (resta la colonna); tolto "Togli priorità": le lettere A-E sono interruttori.
+- "AVVIA DIARIO" (al posto di Riavvia monitoraggio) e all'avvio dopo almeno 6 ore dall'invio del report:
+  "E' un nuovo giorno di lavoro? Se sì, premi per cancellare le attività passate e già inviate." Con Sì le attività
+  vengono tolte dal report e conservate in archivio (il registro e le ore effettuate le mantengono).
+- Tasto "Vedi bozza e-mail e poi invia".
+
+NOVITA' REV.22
+- Se l'eseguibile è bloccato ("Accesso negato") si avvia con il file .bat, che torna disponibile e non viene più
+  spostato in Superati; icona e avvio automatico seguono il modo con cui il programma è stato aperto.
+- L'eseguibile spiega la causa del blocco e cosa fare.
+
+NOVITA' REV.21
+- Tolta la verifica operatore Eduplanweb: all'avvio non servono più script né chiave API e non compare più l'avviso.
+
+NOVITA' REV.20
+- Palette: tasto "Riunione", grigio a riposo e rosso quando è attivo; alla fine cliente, descrizione e priorità.
+
+NOVITA' REV.19
+- Priorità e modifiche visibili subito (prima servivano circa 10 secondi); nuove attività subito in tabella.
+- Riga verde IN CORSO con contatore al secondo; schema PER RAGIONE SOCIALE sempre visibile in alto.
+- Due monitor: le finestre del programma compaiono sul monitor dove si lavora.
+- Domanda prima dell'invio: "Hai controllato il report e eliminato le righe che non vuoi inviare?".
+- Tasto Elimina con conferma "Sei sicuro di eliminare questa riga?" in ogni finestra con righe.
+- Testo dei tasti non più tagliato (adattamento allo zoom di Windows).
+
+NOVITA' REV.18
+- Aggiungi riga per il lavoro a PC spento: orari (anche fuori dalla giornata rilevata o sovrapposti), luogo,
+  azienda e descrizione.
+- Segnalazioni per migliorare: sempre dalla casella di invio già definita.
+- Priorità mai obbligatoria (resta l'ordinamento A, B, C, D, E).
+
+NOVITA' REV.17
+- Corretto l'errore all'apertura "Impossibile archiviare System.Drawing.Bitmap nella colonna Icona".
+- Palette: tolto il tasto Pausa (pausa calcolata in automatico), aggiunto il tasto "Apri app".
+
+NOVITA' REV.16
+- A fine telefonata (palette In arrivo / In uscita) e al ritorno al PC: richiesti nome del cliente e descrizione
+  dell'attività svolta (entrambi obbligatori); priorità facoltativa. In tabella: Ragione sociale = cliente,
+  Attività svolta = "Telefonata ricevuta/fatta: descrizione".
+
+NOVITA' REV.15
+- (Superata dalla rev.21) Verifica operatore Eduplanweb: se non riesce, l'avviso dice quale file manca (script di verifica o chiave API)
+  e dove lo cerca, permette di indicarlo subito, compare al massimo una volta al giorno e mai all'avvio di Windows.
+  Percorsi modificabili in Impostazioni > Percorso chiave API / Percorso script di verifica operatore.
+
+NOVITA' REV.14
+- Tolta la schermata scura "Clicca qui per vedere il tuo report...": a ogni apertura compare solo la schermata
+  con accordo di riservatezza e informativa.
+
+NOVITA' REV.13
+- Al tasto Invia report: controllo delle attività estranee al lavoro per SAFETIA (righe rosse da approvare,
+  modificare o eliminare) e domanda finale di conferma del report e del tempo da fatturare.
+- Corretto: il report di oggi ora vede subito le nuove attività rilevate mentre è aperto.
+
+NOVITA' REV.12
+- Destinatari del report e delle segnalazioni chiesti alla prima installazione (nessun indirizzo predefinito).
+- Prima dell'invio la mail si apre come bozza in Outlook: si controlla e si preme Invia.
+
+NOVITA' REV.11
+- Cliente letto dalle intestazioni dei documenti e dallo schermo; SAFETIA se non trovato.
+- Tipo di attività sempre scelto tra i nomi dei tasti.
+- Palette Pausa / Telefonata in arrivo / Telefonata in uscita sempre visibile sopra l'orologio.
+- Riquadri TEMPO LAVORATO OGGI, TEMPO FATTURATO AL CLIENTE (obiettivo 75%), TEMPO ADDEBITATO A SAFETIA.
+
+USO
+- Il programma resta attivo vicino all'orologio e rileva programma e finestra in uso ogni 5 secondi.
+- Clic sull'icona (desktop o vicino all'orologio): si apre subito la schermata con accordo di riservatezza e
+  informativa, poi il report a pieno schermo.
+- In alto: ora attuale, ore lavorate, pausa, telefonate, totale giornata (costante), stato del monitoraggio.
+- Colonne: Priorità, Stato, Ora inizio, Ora fine, HH:MM:SS impiegati, Tempo presunto, Icona, Tipo attività,
+  Ragione sociale, Attività svolta, Miei appunti, In capo a Safetia, Rilevato dal PC. Ore e minuti in grassetto.
+- Un clic su una cella la apre in modifica; un clic su icona o tipo apre i tasti del tipo di attività.
+- PRIORITÀ (facoltativa): clic sulla lettera A-E = si seleziona (nella legenda, nelle finestre aperte e sulle righe
+  selezionate in tabella); di nuovo clic = si deseleziona. Clic sulla cella Priorità = assegna la lettera selezionata;
+  di nuovo clic con la stessa lettera = la toglie. Oppure scrivere la lettera. La riga va subito al suo posto.
+- Aggiungi riga: anche per il lavoro fatto a PC spento (es. sopralluogo del mattino): orari, luogo, azienda,
+  descrizione, tipo, priorità facoltativa. Gli orari possono essere fuori da quelli rilevati o sovrapposti ad altre
+  righe: il nuovo inserimento prevale nel tratto in comune (viene chiesta conferma). Il totale del giorno si allunga.
+- Elimina riga (o tasto Canc): selezionare la riga, conferma "Sei sicuro di eliminare questa riga?"; il tempo
+  eliminato diventa pausa. Lo stesso tasto Elimina con conferma c'è nelle regole e negli allegati delle segnalazioni.
+- In alto lo schema PER RAGIONE SOCIALE: tempo e % di ogni cliente; clic su un riquadro = solo le sue righe.
+- La riga verde IN CORSO è l'attività che si sta svolgendo: ora di fine e durata si aggiornano ogni secondo.
+- Con due monitor, report, palette e pannelli compaiono sul monitor dove si sta lavorando.
+- Mouse e tastiera fermi oltre 5 minuti = pausa. Al ritorno un pannello vicino all'orologio chiede: telefonata fatta,
+  ricevuta, pausa, sopralluogo, ricevimento clienti, riunione, coordinamento, imprevisti, trasferta, varie (con chi).
+- Ore 18:00 (modificabile: Assistenza > Orario del promemoria): avviso "Clicca qui per aprire l'assistente attività svolte".
+- SOSPENDI DIARIO ferma la rilevazione e lascia aperto il report; AVVIA DIARIO la riprende.
+- Pianificazione sempre attiva: Pianifica attività (priorità, ragione sociale, che cosa, tempo presunto), Collega a
+  pianificata (orari e consuntivo calcolati dalle righe svolte), Fatta / da fare, Riporta a domani.
+- Salvataggio automatico ogni minuto nella cartella dati del PC.
+
+COME INTERPRETA
+Solo regole locali, nessun servizio esterno:
+- CLIENTE: regole, correzioni imparate, cartelle clienti, forma societaria nel percorso o nel titolo, poi
+  INTESTAZIONE del documento in primo piano (Word: intestazione e prima pagina; Excel: intestazione di stampa e
+  celle A1:L20), poi LETTURA DELLO SCHERMO con l'OCR incluso in Windows 10/11 (parte alta dello schermo, per PDF,
+  browser e altri programmi). L'immagine resta in memoria e non viene salvata: si conserva solo il nome trovato.
+  SAFETIA (carta intestata) viene ignorata. Se il cliente non si trova: SAFETIA.
+  Lettura dallo schermo disattivabile: Assistenza > Leggi il nome del cliente dallo schermo.
+- TIPO DI ATTIVITÀ: sempre uno dei nomi dei tasti (es. Mail ricevute, Mail inviate, Stesura documenti, Preventivi,
+  Riunione / call, Ricerca e studio della normativa...), dedotto da programma, titolo e parole chiave.
+Le correzioni della ragione sociale vengono imparate per cartella.
+
+PALETTE SOPRA L'OROLOGIO (sempre visibile)
+Apri app: apre il report. Riunione (grigio a riposo, rosso quando attivo), Telefonata in arrivo, Telefonata in
+uscita: clic all'inizio, clic alla fine (il tasto diventa rosso con il
+tempo che scorre). Alla fine si scrivono NOME DEL CLIENTE (SAFETIA per le riunioni interne), DESCRIZIONE
+DELL'ATTIVITÀ svolta e priorità.
+La PAUSA non ha un tasto: la calcola il programma (mouse e tastiera fermi oltre 5 minuti, esclusi i tempi delle
+telefonate registrate). Al ritorno al PC resta la domanda su cosa è stato fatto.
+
+RIQUADRI IN ALTO
+TEMPO LAVORATO OGGI; TEMPO FATTURATO AL CLIENTE in ore e % sulle ore lavorate (obiettivo 75%: rosso sotto 65%,
+arancione da 65% a 75%, verde da 75%; soglie in Assistenza > Soglie del tempo fatturato); TEMPO ADDEBITATO A
+SAFETIA = ore e % restanti (lavoro per SAFETIA o righe "in capo a Safetia"). Gli stessi valori vanno in mail ed Excel.
+Regole modificabili in Impostazioni > Regole attività / Regole ragioni sociali / Cartelle clienti / Ore da preventivo.
+
+ESPORTAZIONE E REGISTRO
+- Cartella "Assistente attività" sul desktop (modificabile con Sfoglia): un file Excel per ogni esportazione del giorno
+  e il file unico "Diario - registro.xlsx", aggiornato a ogni esportazione (il giorno riesportato
+  sostituisce le sue righe precedenti). Se il registro è aperto in Excel viene aggiornato alla volta successiva.
+- L'Excel lo scrive il programma: non serve Excel per crearlo.
+
+MAIL
+- "Vedi bozza e-mail e poi invia":
+  1. CONTROLLO: le attività che sembrano estranee al lavoro per SAFETIA (posta personale, social, streaming,
+     acquisti, sport, scommesse, viaggi, banca personale, certificati medici e pratiche personali, contenuti non
+     consoni) compaiono in una finestra, tutte già spuntate. "Elimina e poi invia": le spuntate vengono eliminate
+     (il tempo diventa pausa), le altre considerate lavoro, e si prosegue. "Modifica testi": si torna alla tabella
+     con le righe spuntate selezionate per correggerle; poi si preme di nuovo il tasto di invio.
+  2. DOMANDA FINALE: "Hai controllato il report e eliminato le righe che non vuoi inviare?" con tempo lavorato,
+     fatturato al cliente e addebitato a SAFETIA.
+  3. Salva, crea l'Excel, aggiorna il registro e apre la BOZZA in Outlook: si controlla e si preme Invia.
+- Destinatari chiesti alla prima installazione; si cambiano in Impostazioni > Destinatari delle mail.
+- Oggetto: data ISO + "Report attività del giorno" + Cognome e Nome. Testo con tabelle colorate, Excel allegato.
+- Mittente: la casella di Outlook scelta al primo avvio (tasto "Cambia casella"). Serve Outlook classico.
+
+SEGNALAZIONE PER MIGLIORARE
+Tasto "Segnalazione per migliorare": descrizione, immagini incollate con Ctrl+V (es. dopo Win+Maiusc+S), "Carica
+allegati" o trascinamento di file e immagini. Mittente: sempre la casella di invio già definita. Copia salvata in Desktop\Diario del giorno\Segnalazioni; la mail si apre
+come bozza in Outlook per il controllo prima dell'invio. Destinatario indicato alla prima installazione.
+
+LEGENDA TASTI (icona - tasto - descrizione)
+BARRA COMANDI
+  📅  Cambia giorno                            Calendario per aprire un altro giorno (giorni con attività in grassetto); se il Diario di quel giorno è già stato inviato lo segnala, ma si può inviare di nuovo
+  📅  Oggi                                     Mostra il report del giorno corrente
+  ➕   Aggiungi / Pianifica                     Con gli orari: attività svolta (anche a PC spento). Senza orari: attività pianificata, in alto e collegata da sola alle attività dello stesso cliente. Le aziende scritte vengono ricordate e suggerite
+  🔗  Collega a pianificata                    Collega a mano le righe selezionate a un'attività pianificata
+  🗑  Elimina riga                             Selezionare la riga e premere Elimina riga (o il tasto Canc): chiede "Sei sicuro di eliminare questa riga?". Il tempo diventa pausa
+  🏷  Tipo attività                            Assegna il tipo di attività alle righe selezionate (anche 1 clic sulla cella)
+  🚫  Seleziona / Deseleziona le attività personali Seleziona le righe rosse (attività che sembrano personali): poi Elimina riga o Approva riga; di nuovo clic = toglie la selezione
+  ✔   Approva riga                             Conferma come lavoro una riga rossa segnalata al controllo prima dell'invio
+  💾  Salva                                    Salva subito le correzioni del report (salvataggio automatico ogni minuto)
+  ⏹   SOSPENDI DIARIO                          Ferma la rilevazione e mostra il report
+  ▶   AVVIA DIARIO                             Tre scelte: ricomincia da dove aveva sospeso (stesso giorno); nuovo giorno - invia le attività non ancora inviate; nuovo giorno - cancella le attività già inviate e riparti da tabella vuota (attivo solo se inviate, con data e ora di invio)
+  📊  Esporta in Excel (menu File)             Crea il file "Diario del giorno" nella cartella "Diario del giorno" del desktop e aggiorna "Diario - registro.xlsx"
+  💾  Salva con nome (menu File)               Crea il file Excel nel percorso scelto
+  📂  Apri cartella (menu File)                Apre la cartella degli export
+  📁  Sfoglia cartella                         Sceglie la cartella degli export
+  ❓   Legenda tasti (menu ? o F1)              Apre questa tabella
+      Spegni Diario                            In alto: chiude il programma dopo conferma; i dati nella tabella non si azzerano
+  🗑  Reset dati                               In alto: cancella le attività del giorno visualizzato dopo due conferme (Excel esportati e registro restano)
+  💡  Segnalazione per migliorare              Descrizione, immagini dagli appunti, allegati o trascinamento: bozza in Outlook per chi cura il programma
+
+PRIORITÀ (MODULO DR-GC15)
+  A   Priorità A                               URGENTE: se non la faccio avrò/creo problemi
+  B   Priorità B                               URGENTE: se non la faccio avrò/creo problemi
+  C   Priorità C                               IMPORTANTE: fare, ma posso rimandare
+  D   Priorità D                               Non ho tempo e posso delegarla
+  E   Priorità E                               Eliminare
+      Come si usa                              Clic sulla lettera = si seleziona (qui, nelle finestre e sulle righe selezionate); di nuovo clic = si deseleziona. Clic sulla cella Priorità = assegna, di nuovo clic con la stessa lettera = toglie. A in alto, poi B, C, D, E. Facoltativa
+
+PIANIFICAZIONE
+  ⏭   Riporta a domani                         Copia al giorno dopo le attività pianificate selezionate non fatte: si ritrovano in alto aprendo il programma domani
+
+INVIO MAIL
+  📝  Testo mail...                            Testo della mail con segnaposto {Nome} {Data} {Righe} {Tabella}
+  📮  Cambia casella                           Sceglie la casella di Outlook da cui inviare il report (chiesta al primo avvio)
+      Colonna Scegli                           Spunta le attività da inviare al gestionale; clic sull'intestazione = tutte o nessuna
+  📅  Copia nel calendario Outlook             Attività di almeno 1 ora = un appuntamento ciascuna; le più brevi in un appuntamento dalle 18:00 alle 18:30. Nessun doppione
+  🗂  Invio e-mail solo attività selezionate   Mail con le sole attività spuntate. Oggetto: "Invio attività svolte da inserire a gestionale Eduplanweb del AAAA-MM-GG dalle ore HH:MM alle ore HH:MM"
+  📝  Modifica testi (controllo prima dell'invio) Torna alla tabella con le righe spuntate selezionate, per correggerne il testo
+  🗑  Elimina e poi invia (controllo prima dell'invio) Elimina le righe spuntate (il tempo diventa pausa), considera lavoro le altre e prosegue con la bozza
+  ✉   Vedi bozza e-mail e poi invia            Controlla le righe, chiede conferma, salva l'Excel nella cartella del desktop, aggiorna il registro e apre la bozza in Outlook: controllarla e premere Invia
+  ✔   Registra (pannello pausa)                Registra telefonata, riunione o attività svolta lontano dal PC
+
+TIPI DI ATTIVITÀ - TECNICO E COMMESSE
+  🚨  Verifica attività urgenti                Primi 10 minuti: controllo solo delle attività urgenti, senza leggere altre e-mail
+  🔍  Sopralluogo dal cliente                  Visita presso il cliente: rilievi, verifiche, verbale
+  📝  Stesura documenti e invio per e-mail     Redazione di DVR, POS, PSC, relazioni, verbali e invio al cliente
+  📑  Analisi documenti e schemi del cliente   Lettura di documenti ricevuti, schemi di impianto, richieste del cliente
+  📦  Consegna dal cliente                     Consegna di documenti o materiale presso il cliente
+  🤝  Ricevimento clienti                      Cliente ricevuto in ufficio
+  📚  Ricerca e studio della normativa         Norme, leggi, interpelli, circolari (Normattiva, Gazzetta, INAIL, VVF...)
+  📊  Creazione slide                          Preparazione presentazioni e dispense in PowerPoint
+  💶  Preventivi e offerte                     Preparazione, aggiornamento e invio di preventivi e offerte
+  📋  Gestione commesse e pianificazione       Organizzazione delle commesse, consuntivi ore, pianificazione sopralluoghi
+  🔥  Prova di emergenza                       Organizzazione o assistenza a prove di evacuazione
+  🚗  Trasferta                                Viaggio di andata e ritorno dal cliente o dal cantiere
+  ⚠   Emergenze / problemi / imprevisti        Attività non prevista che ha interrotto il lavoro pianificato
+
+TIPI DI ATTIVITÀ - FORMAZIONE
+  👤  Ricerca docente                          Ricerca e contatto dei docenti per i corsi
+  📅  Organizzazione pre-corso                 Edizioni, iscrizioni, modulistica, convocazioni prima del corso
+  🎓  Docenza                                  Ore di lezione in aula o in videoconferenza
+  👥  Tutoraggio                               Assistenza ai corsi in svolgimento (aula o webinar Zoom)
+  ✅   Organizzazione post-corso                Verbali, verifiche, chiusura del corso
+  🖨  Attestati e scansioni                    Preparazione attestati e scansione della modulistica
+  🗂  Gestionale e anagrafiche                 Eduplanweb, ODOO, anagrafiche aziende e lavoratori
+  📣  Marketing - social - vendite             Social, pubblicazioni, attività commerciali
+  📖  Formazione e aggiornamento personale     Corsi e lezioni seguiti dall'operatore
+
+TIPI DI ATTIVITÀ - COMUNICAZIONE
+  💬  Gestione e-mail / WhatsApp / Teams       Lettura e risposta a messaggi su più canali
+  📞  Telefonata fatta                         Chiamata in uscita: scrivere con chi
+  📲  Telefonata ricevuta                      Chiamata in entrata: scrivere chi ha chiamato
+  📹  Riunione / call                          Riunioni in presenza o online con clienti o fornitori
+  📥  Mail ricevute (lettura)                  Lettura delle mail in arrivo (MAIL IN)
+  📤  Mail inviate                             Scrittura e invio di mail (MAIL OUT)
+  🗣  Coordinamento interno                    Punto della situazione con colleghi e responsabili
+
+TIPI DI ATTIVITÀ - ALTRO
+  🏛  Pratiche amministrative e bandi          Voucher, MIMIT, Invitalia, accreditamenti, pratiche
+  💻  Sviluppo strumenti interni               Modelli, template e software interni Safetia
+  🗓  Pianificazione di domani                 Elenco delle cose da fare il giorno dopo (circa 10 minuti)
+  ⏸   Interrotto                               Attività interrotta: scrivere per cosa
+  ☕   Pausa                                    Pausa: non conta nelle ore lavorate
+  🏖  Assenza / permesso                       Assenza o permesso: non conta nelle ore lavorate
+  📌  Varie                                    Attività non classificata
+
+PALETTE SOPRA L'OROLOGIO (SEMPRE VISIBILE)
+  📲  In arrivo                                Telefonata in arrivo: clic quando inizia e quando finisce, poi nome del cliente, descrizione dell'attività e priorità
+  📞  In uscita                                Telefonata in uscita: clic quando inizia e quando finisce, poi nome del cliente, descrizione dell'attività e priorità
+  👥  Riunione                                 Grigio a riposo, rosso quando è attivo: clic all'inizio e alla fine della riunione, poi nome del cliente (SAFETIA se interna), descrizione e priorità
+  📋  Apri app / Chiudi app                    Apre il Diario del giorno; quando è aperto il tasto diventa "Chiudi app". Tasti verdi con "Diario attivo", grigi con "Diario in pausa", rossi quando premuti. Palette spostabile trascinandola
+      Pausa (automatica)                       Calcolata dal programma: mouse e tastiera fermi oltre 5 minuti, esclusi i tempi delle telefonate registrate
+
+RIQUADRI IN ALTO
+      PER RAGIONE SOCIALE                      Schema sempre visibile: tempo e % per ragione sociale con barra; clic su un riquadro = mostra solo quelle righe
+      Riga verde IN CORSO                      Attività che si sta svolgendo adesso: ora di fine e durata aggiornate ogni secondo; il suo riquadro per ragione sociale è verde
+      TEMPO LAVORATO OGGI                      Ore di lavoro (PC, telefonate, attività registrate), senza pause e assenze
+      TEMPO FATTURATO AL CLIENTE               Ore e % su lavorato con ragione sociale di un cliente e non "in capo a Safetia". Obiettivo 75%: rosso sotto 65%, arancione 65-75%, verde da 75% (soglie modificabili)
+      TEMPO ADDEBITATO A SAFETIA               Ore e % restanti: lavoro per SAFETIA o "in capo a Safetia"
+
+COLORI DELLA TABELLA
+      Riga grigia                              Pausa o assenza: non conta nelle ore lavorate
+      Riga azzurra                             Telefonata fatta o ricevuta
+      Riga gialla                              Attività pianificata (verde se fatta, grigia se rimandata o eliminata)
+      Testo in corsivo                         Riga inserita o corretta dall'operatore
+      Riga rossa "DA VERIFICARE"               Attività che sembra personale (posta personale, siti non pertinenti, pratiche personali): sempre in rosso. Approvare, modificare o eliminare
+      Orari e durata                           Ora inizio e ora fine in HH:MM; durata con HH:MM in grassetto e secondi normali
+
+DATI E RISERVATEZZA
+- Dati rilevati solo su questo PC: %LOCALAPPDATA%\SAFETIA\AssistenteAttivita (una cartella per giorno).
+- Uso subordinato a: accordo RSA/RSU o autorizzazione ITL (art. 4 c.1 L. 300/1970), informativa (art. 4 c.3
+  L. 300/1970, art. 13 Reg. UE 2016/679), valutazione DPIA (art. 35 Reg. UE 2016/679).
+
+AGGIORNAMENTI
+Copiare la nuova revisione (.ps1 e Istruzioni) nella stessa cartella: entro 5 minuti il programma si riavvia e sposta
+le precedenti in Superati. L'eseguibile "SAFETIA Diario del giorno.exe" non cambia nome.
+
+SE NON PARTE
+- "Impossibile avviare il programma: Accesso negato": l'antivirus (es. Kaspersky) impedisce all'eseguibile di
+  avviare PowerShell. Avviare con "Avvia SAFETIA Diario del giorno.bat": da quel momento icona sul
+  desktop e avvio automatico useranno il .bat. Soluzione definitiva: l'amministratore aggiunge l'eseguibile alle
+  applicazioni attendibili dell'antivirus (meglio ancora: eseguibile firmato con certificato aziendale).
+- "Windows ha protetto il PC" (file scaricato o ricevuto via mail): Ulteriori informazioni > Esegui comunque,
+  oppure tasto destro sull'.exe > Proprietà > Sblocca. Se l'antivirus lo blocca, avvisare l'amministratore.
+- Errori: file "SAFETIA Diario del giorno log <utente>.txt" nella cartella del programma.

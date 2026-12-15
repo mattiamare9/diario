@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SAFETIA Diario del giorno</AssemblyName>
+    <RootNamespace>Diario</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Product>SAFETIA Diario del giorno</Product>
+    <Company>SAFETIA SRL</Company>
+    <Copyright>Copyright © SAFETIA SRL</Copyright>
+    <Version>0.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Velopack" Version="1.2.161" />
+    <EmbeddedResource Include="app.ico" LogicalName="app.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Diario.Core\Diario.Core.csproj" />
+  </ItemGroup>
+
+</Project>

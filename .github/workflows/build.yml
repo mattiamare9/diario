@@ -1,0 +1,49 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      VERSIONE: 1.0.${{ github.run_number }}
+      REPO: https://github.com/${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Test
+        run: |
+          dotnet test tests/Diario.Core.Tests
+          dotnet test tests/Diario.Tests
+
+      - name: Publish
+        run: dotnet publish src/Diario -c Release -r win-x64 --self-contained -o publish -p:Version=${{ env.VERSIONE }}
+
+      - name: Pacchetto Velopack
+        run: |
+          dotnet tool install -g vpk --version 1.2.161
+          vpk download github --repoUrl ${{ env.REPO }} --pre --token ${{ secrets.GITHUB_TOKEN }}
+          vpk pack -u SafetiaDiario -v ${{ env.VERSIONE }} -p publish -e "SAFETIA Diario del giorno.exe" --packTitle "SAFETIA Diario del giorno" -i src/Diario/app.ico --shortcuts Desktop,StartMenuRoot
+
+      - name: Prova di avvio
+        shell: pwsh
+        run: ./tools/ci/screenshot.ps1 -Setup Releases/SafetiaDiario-win-Setup.exe
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prova-avvio
+          path: screenshot.png
+
+      - name: Release (prerelease fino alla fase 5)
+        run: vpk upload github --repoUrl ${{ env.REPO }} --token ${{ secrets.GITHUB_TOKEN }} --publish --pre --releaseName "Diario ${{ env.VERSIONE }}" --tag v${{ env.VERSIONE }}

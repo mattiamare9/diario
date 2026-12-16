@@ -3,7 +3,14 @@ using System.Globalization;
 namespace Diario.Core;
 
 /// <summary>I dati di un giorno: segmenti rilevati, righe dell'operatore, tempi tolti, attività pianificate.</summary>
-public sealed record DatiGiorno(DateTime Data, List<Segmento> Segmenti, List<Riga> Manuali, List<Intervallo> Esclusioni, List<Piano> Piani);
+public sealed class DatiGiorno(DateTime data, List<Segmento> segmenti, List<Riga> manuali, List<Intervallo> esclusioni, List<Piano> piani)
+{
+    public DateTime Data { get; } = data;
+    public List<Segmento> Segmenti { get; set; } = segmenti;
+    public List<Riga> Manuali { get; set; } = manuali;
+    public List<Intervallo> Esclusioni { get; } = esclusioni;
+    public List<Piano> Piani { get; } = piani;
+}
 
 /// <summary>Regole caricate dalla cartella dati.</summary>
 public sealed record Regole(List<Regola> Attivita, List<Regola> RagioniSociali, List<Regola> Apprese, List<string> Radici);

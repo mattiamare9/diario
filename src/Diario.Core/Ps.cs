@@ -6,7 +6,7 @@ namespace Diario.Core;
 /// Gli operatori di PowerShell usati dallo script, con la stessa semantica:
 /// -match, -replace e -split non distinguono maiuscole e minuscole, -eq sulle stringhe nemmeno.
 /// </summary>
-static class Ps
+public static class Ps
 {
     const RegexOptions I = RegexOptions.IgnoreCase;
     public static readonly StringComparer Ci = StringComparer.OrdinalIgnoreCase;

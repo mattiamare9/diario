@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diario del giorno · Safetia</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --bg:#f4f4f5; --card:#fff; --fg:#262628; --muted:#5c5c60; --line:#e2e2e4; --brand:#f15b29; --primary:#c8421a; --on:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#18181a; --card:#212123; --fg:#ececee; --muted:#a7a7ad; --line:#2d2d30; --primary:#f15b29; --on:#18181a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:600px; margin:0 auto; padding:48px 20px 64px; display:flex; flex-direction:column; gap:18px; }
+  header { display:flex; align-items:center; gap:16px; }
+  header img { width:64px; height:64px; }
+  h1 { margin:0; font-size:30px; letter-spacing:-0.02em; }
+  .sub { margin:2px 0 0; color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--line); border-top:4px solid var(--brand); border-radius:12px; padding:22px; display:flex; flex-direction:column; gap:12px; }
+  .card.plain { border-top:1px solid var(--line); }
+  .btn { display:inline-flex; justify-content:center; align-items:center; gap:10px; min-height:52px; padding:0 22px; border-radius:10px;
+    background:var(--primary); color:var(--on); font-weight:600; font-size:17px; text-decoration:none; }
+  .btn:hover { filter:brightness(1.06); }
+  .btn:focus-visible { outline:3px solid var(--brand); outline-offset:3px; }
+  .btn svg { width:20px; height:20px; }
+  .meta, .note { margin:0; color:var(--muted); font-size:14px; }
+  h2 { margin:0; font-size:17px; }
+  ol { margin:0; padding-left:20px; display:flex; flex-direction:column; gap:8px; }
+  .warn { display:none; margin:0; font-size:15px; }
+  .not-windows .warn { display:block; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>Diario del giorno</h1>
+      <p class="sub">Registra da solo le attività svolte al PC durante la giornata e prepara il report da inviare. I dati restano sul tuo PC.</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <a class="btn" href="SafetiaDiario-win-Setup.exe" download="SafetiaDiario-win-Setup.exe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      Scarica per Windows
+    </a>
+    <p class="meta">Build __BUILD__ · __DATE__ · __SIZE__ · si installa per il solo utente, senza permessi di amministratore</p>
+    <p class="warn"><strong>Non sei su un PC Windows:</strong> il Diario funziona solo su Windows. Apri questa pagina dal PC su cui ti serve.</p>
+  </section>
+
+  <section class="card plain">
+    <h2>Come si avvia</h2>
+    <ol>
+      <li>Premi <strong>Scarica per Windows</strong> e apri il file scaricato.</li>
+      <li>Se Windows mostra «Windows ha protetto il PC», scegli <strong>Ulteriori informazioni → Esegui comunque</strong>: il programma è di Safetia, non dallo Store.</li>
+      <li>Il Diario si installa, mette l'icona sul Desktop e parte da solo a ogni avvio di Windows.</li>
+      <li>Al primo avvio si apre il browser: <strong>entra con la passkey di Argo</strong> e torna al programma. Il login si ripete al massimo una volta al mese.</li>
+    </ol>
+    <p class="note">Gli aggiornamenti arrivano da soli: non serve scaricare di nuovo. Se c'era il vecchio Diario (script), viene chiuso e sostituito; i dati restano quelli.</p>
+  </section>
+</main>
+<script>
+  if (!/windows/i.test(navigator.userAgent)) document.body.classList.add("not-windows");
+</script>
+</body>
+</html>

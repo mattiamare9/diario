@@ -45,5 +45,43 @@ jobs:
           name: prova-avvio
           path: screenshot.png
 
-      - name: Release (prerelease fino alla fase 5)
-        run: vpk upload github --repoUrl ${{ env.REPO }} --token ${{ secrets.GITHUB_TOKEN }} --publish --pre --releaseName "Diario ${{ env.VERSIONE }}" --tag v${{ env.VERSIONE }}
+      - name: Release
+        run: vpk upload github --repoUrl ${{ env.REPO }} --token ${{ secrets.GITHUB_TOKEN }} --publish --releaseName "Diario ${{ env.VERSIONE }}" --tag v${{ env.VERSIONE }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: setup
+          path: Releases/SafetiaDiario-win-Setup.exe
+          retention-days: 1
+
+  # Lo stesso Setup va su assistente.safetia.it, dietro il login Argo (solo chi ha il gruppo app-assistente
+  # lo scarica). La chiave può solo sincronizzare quella cartella sulla VPS (rrsync).
+  pubblica:
+    needs: windows
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: setup
+      - name: Pubblica su assistente.safetia.it
+        env:
+          SSH_KEY: ${{ secrets.ASSISTENTE_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+        run: |
+          mkdir -p site
+          cp SafetiaDiario-win-Setup.exe download/icon.png site/
+          size=$(numfmt --to=si --suffix=B --format='%.0f' "$(stat -c %s SafetiaDiario-win-Setup.exe)")
+          sed -e "s|__BUILD__|1.0.${{ github.run_number }}|" -e "s|__DATE__|$(TZ=Europe/Rome date +%d/%m/%Y)|" -e "s|__SIZE__|$size|" \
+            download/index.html > site/index.html
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          rsync -rlz --delete -e "ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes" site/ root@195.231.64.149:./
+      # restano le ultime 3 release, per poter tornare indietro
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list -R "$GITHUB_REPOSITORY" -L 100 --json tagName,createdAt \
+            -q '[.[] | select(.tagName | startswith("v1."))] | sort_by(.createdAt) | reverse | .[3:] | .[].tagName' |
+          while read -r t; do gh release delete "$t" -R "$GITHUB_REPOSITORY" --yes --cleanup-tag; done

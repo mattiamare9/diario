@@ -34,6 +34,13 @@ public sealed class Archivio(string dataDir, Action<string>? log = null)
     public string GiorniDir => Path.Combine(DataDir, "giorni");
     public string FileImpostazioni => Path.Combine(DataDir, "impostazioni.json");
     string F(string nome) => Path.Combine(DataDir, nome);
+    /// <summary>File della cartella dati (log_invii.csv, conferme_lettura.csv, registro_esportazioni.csv...).</summary>
+    public string Percorso(string nome) => F(nome);
+    public List<Dictionary<string, string>> Tabella(string nome, string[] col) => Csv.Leggi(F(nome), col, log);
+    public void SalvaTabella(string nome, string[] col, IEnumerable<IReadOnlyDictionary<string, string>> righe) =>
+        Csv.Scrivi(F(nome), col, righe.Select(r => col.Select(c => r.TryGetValue(c, out var v) ? v : "").ToArray()));
+    public List<Regola> TabellaRegole(string nome) => LeggiRegole(nome);
+    public void SalvaRegole(string nome, IEnumerable<Regola> l) => ScriviRegole(nome, l);
 
     public string CartellaGiorno(DateTime d) => Path.Combine(GiorniDir, d.ToString("yyyy-MM-dd", Inv));
     string FG(DateTime d, string nome) => Path.Combine(CartellaGiorno(d), nome);

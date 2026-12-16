@@ -15,6 +15,8 @@ static class Win32
     [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(IntPtr h, out uint pid);
     [DllImport("user32.dll")] static extern bool GetLastInputInfo(ref LASTINPUTINFO l);
 
+    public static IntPtr FinestraAttiva() => GetForegroundWindow();
+
     public static double IdleSec()
     {
         var l = new LASTINPUTINFO { cbSize = (uint)Marshal.SizeOf<LASTINPUTINFO>() };

@@ -18,6 +18,7 @@
 
   <ItemGroup>
     <PackageReference Include="Velopack" Version="1.2.161" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
     <EmbeddedResource Include="app.ico" LogicalName="app.ico" />
   </ItemGroup>
 
@@ -25,4 +26,7 @@
     <ProjectReference Include="..\Diario.Core\Diario.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <AssemblyMetadata Include="DataBuild" Value="$([System.DateTime]::Now.ToString('yyyy-MM-ddTHH:mm'))" />
+  </ItemGroup>
 </Project>

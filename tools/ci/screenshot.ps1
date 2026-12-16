@@ -2,6 +2,11 @@
 param([string]$Setup, [string]$Out = 'screenshot.png')
 $ErrorActionPreference = 'Stop'
 Start-Process -FilePath $Setup -ArgumentList '--silent' -Wait
+# solo sulla macchina di prova: accesso Argo verificato da poco (nessun token) e domande del primo avvio già fatte
+$argo = "$env:LOCALAPPDATA\Safetia\Argo"; New-Item -ItemType Directory -Force $argo | Out-Null
+'{"LastOk":"' + [DateTimeOffset]::UtcNow.ToString('o') + '","Denials":0,"Token":null}' | Set-Content "$argo\assistente.json" -Encoding utf8NoBOM
+$dati = "$env:LOCALAPPDATA\SAFETIA\AssistenteAttivita"; New-Item -ItemType Directory -Force $dati | Out-Null
+'{"PrimoAvvioFatto":true,"NomeOperatore":"Prova CI","Destinatario":"prova@example.com","DestSegnalazioni":"prova@example.com","CasellaMail":"prova@example.com"}' | Set-Content "$dati\impostazioni.json" -Encoding utf8
 # con --silent il Setup non apre il programma: lo si apre come farebbe l'utente dall'icona
 Start-Process -FilePath "$env:LOCALAPPDATA\SafetiaDiario\current\SAFETIA Diario del giorno.exe"
 Start-Sleep -Seconds 8

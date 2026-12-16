@@ -27,6 +27,7 @@ public sealed class Campionatore(DateTime giorno, List<Segmento> segmenti)
     DateTime? inattivoDa, ultimoCampione, ultimoOcr;
     readonly Dictionary<string, string> docLetti = new(StringComparer.OrdinalIgnoreCase);
     readonly Dictionary<string, string> clientiSchermo = new(StringComparer.OrdinalIgnoreCase);
+    public IReadOnlyDictionary<string, string> ClientiSchermo => clientiSchermo;
     readonly HashSet<string> ocrChieste = new(StringComparer.OrdinalIgnoreCase);
 
     public void Sospendi(bool attivo)

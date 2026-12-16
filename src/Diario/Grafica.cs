@@ -34,6 +34,7 @@ static class Grafica
 
     public static Font F(float pt, FontStyle st = FontStyle.Regular) => new(NomeFont, pt, st);
     public static string Ico(int c) => char.ConvertFromUtf32(c);
+    public static Bitmap IconaApp(int lato) => Diario.Icona.Disegna(S(lato), false);
 
     static readonly Dictionary<string, Bitmap> cache = [];
 

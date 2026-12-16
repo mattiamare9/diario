@@ -112,4 +112,13 @@ public static class Testo
         var s = Ps.Replace(n, @"\.[A-Za-z0-9]{1,5}$", "");
         return s == "" ? n : s;
     }
+
+    /// <summary>Get-NomeChiChiama: dal titolo della finestra di un programma che mostra chi chiama, solo il nome.</summary>
+    public static string NomeChiamante(string? titolo)
+    {
+        var t = Regex.Replace(titolo ?? "", "(?i)chi ?chiama", "");
+        t = Regex.Replace(t, @"(?i)(chiamata|in arrivo|da|ricevuta|telefonata|numero)\s*[:\-]?", " ");
+        t = Regex.Replace(t, @"[\+\d\s\-\(\)\./]{6,}", " ");
+        return Regex.Replace(t, @"\s+", " ").Trim(' ', '-', ':', '|');
+    }
 }

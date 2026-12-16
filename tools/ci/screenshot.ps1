@@ -2,6 +2,8 @@
 param([string]$Setup, [string]$Out = 'screenshot.png')
 $ErrorActionPreference = 'Stop'
 Start-Process -FilePath $Setup -ArgumentList '--silent' -Wait
+# con --silent il Setup non apre il programma: lo si apre come farebbe l'utente dall'icona
+Start-Process -FilePath "$env:LOCALAPPDATA\SafetiaDiario\current\SAFETIA Diario del giorno.exe"
 Start-Sleep -Seconds 8
 $p = Get-Process -Name 'SAFETIA Diario del giorno' -ErrorAction SilentlyContinue
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing

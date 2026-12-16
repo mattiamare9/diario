@@ -28,7 +28,7 @@ nel "guscio", non nelle funzioni:
 
 - Perdere i dati già raccolti sui PC: il nuovo programma legge e scrive la stessa cartella e gli stessi file
   (`%LOCALAPPDATA%\SAFETIA\AssistenteAttivita`, con `giorni\…\segmenti.csv`, `impostazioni.json` ecc.) nello stesso formato.
-- Inviare dati fuori dal PC: l'unica connessione permessa è il controllo degli aggiornamenti; le mail restano bozze in Outlook.
+- Inviare dati fuori dal PC: le uniche connessioni sono il controllo degli aggiornamenti e il login Argo (nessun dato del Diario); le mail restano bozze in Outlook.
 - Dare all'antivirus nuovi motivi per segnalarlo (PowerShell, codice generato al volo, avvio nascosto di processi).
 
 ## Approcci considerati
@@ -56,6 +56,14 @@ nel "guscio", non nelle funzioni:
   dei segmenti, regole, lettura e scrittura dei CSV). I test girano anche su Linux; le finestre si provano solo su Windows.
 - **Migrazione dal vecchio programma**: al primo avvio si toglie la vecchia voce di avvio automatico e la vecchia icona
   del desktop, se puntano al .exe o al .bat dello script. Non si cancella nient'altro.
+
+## Aggiunte del 16/12 (richieste di Mattia)
+
+- **Login Argo** come Cattura schermate (`ArgoLogin.cs`, client `argo-desktop`, gruppo `app-assistente`):
+  passkey nel browser alla prima volta, poi un rinnovo automatico ogni giorno. Il browser si riapre solo se il token
+  offline scade (30 giorni senza uso, valore del realm) o se l'accesso viene revocato, quindi al massimo una volta al mese.
+- **Download dal portale**: ogni release va anche su assistente.safetia.it (dietro il login Argo), con
+  `SafetiaDiario-win-Setup.exe`, come catturapagine.safetia.it.
 
 ## Fasi (ognuna rilasciabile)
 

@@ -6,16 +6,20 @@ public sealed class Contesto : ApplicationContext
     readonly NotifyIcon tray;
     readonly SynchronizationContext ui;
     readonly RegisteredWaitHandle attesaMostra;
+    readonly Motore motore;
+    readonly ToolStripMenuItem sospendi;
     FinestraInfo? finestra;
 
     public Contesto(IstanzaUnica istanza, bool nascosto)
     {
         ui = SynchronizationContext.Current ?? new WindowsFormsSynchronizationContext();
+        motore = new Motore();
 
         var menu = new ContextMenuStrip();
         var apri = new ToolStripMenuItem("Apri il report attività") { Font = new Font("Segoe UI", 9f, FontStyle.Bold) };
         apri.Click += (_, _) => Mostra();
-        var sospendi = new ToolStripMenuItem("SOSPENDI DIARIO") { Enabled = false }; // arriva con la fase 4
+        sospendi = new ToolStripMenuItem("SOSPENDI DIARIO");
+        sospendi.Click += (_, _) => motore.Sospendi(!motore.C.Monitoraggio);
         var avvioWin = new ToolStripMenuItem("Avvia con Windows") { CheckOnClick = false };
         avvioWin.Click += (_, _) => CambiaAvvio(avvioWin);
         menu.Opening += (_, _) => avvioWin.Checked = AvvioWindows.Attivo();
@@ -32,6 +36,7 @@ public sealed class Contesto : ApplicationContext
         };
         tray.MouseClick += (_, e) => { if (e.Button == MouseButtons.Left) Mostra(); };
         tray.BalloonTipClicked += (_, _) => Mostra();
+        motore.Cambiato += Stato;
 
         // un'altra copia chiede di mostrare il Diario
         attesaMostra = ThreadPool.RegisterWaitForSingleObject(istanza.Mostra,
@@ -47,6 +52,18 @@ public sealed class Contesto : ApplicationContext
         finestra.Show();
         if (finestra.WindowState == FormWindowState.Minimized) finestra.WindowState = FormWindowState.Normal;
         finestra.Activate();
+    }
+
+    void Stato()
+    {
+        var attivo = motore.C.Monitoraggio;
+        var testo = !attivo ? " - in pausa" : motore.C.Attivo ? " - attivo" : " - in pausa (nessun uso del PC)";
+        if (tray.Text != App.Nome + testo) tray.Text = App.Nome + testo;
+        if (sospendi.Text != (attivo ? "SOSPENDI DIARIO" : "AVVIA DIARIO"))
+        {
+            sospendi.Text = attivo ? "SOSPENDI DIARIO" : "AVVIA DIARIO";
+            tray.Icon = Icona.DaBitmap(Icona.Disegna(32, !attivo));
+        }
     }
 
     void CambiaAvvio(ToolStripMenuItem voce)
@@ -68,6 +85,7 @@ public sealed class Contesto : ApplicationContext
     protected override void ExitThreadCore()
     {
         attesaMostra.Unregister(null);
+        motore.Dispose();
         tray.Visible = false;
         tray.Dispose();
         finestra?.Close();

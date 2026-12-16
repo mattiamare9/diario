@@ -22961,5 +22961,7705 @@ null,
 },
 300
 ]
+},
+{
+"fn": "Legenda",
+"args": []
+},
+{
+"fn": "Destinatari",
+"args": [
+"capo@safetia.it"
+]
+},
+{
+"fn": "Destinatari",
+"args": [
+"a@b.it; A@B.IT, c@d"
+]
+},
+{
+"fn": "Destinatari",
+"args": [
+" x@y.com ;;  "
+]
+},
+{
+"fn": "Destinatari",
+"args": [
+"nome cognome <n@c.it>"
+]
+},
+{
+"fn": "Destinatari",
+"args": [
+""
+]
+},
+{
+"fn": "Destinatari",
+"args": [
+"u@v.w;z@k.org"
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-10T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-10T08:50:36",
+"Fine": "2027-02-10T08:51:01",
+"App": "AcroRd32",
+"Titolo": "Verbale sopralluogo Officina Verdi snc.pdf - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Officina Verdi snc\\POS\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T08:51:01",
+"Fine": "2027-02-10T08:51:26",
+"App": "WINWORD",
+"Titolo": "Relazione rumore Alfa Impianti S.R.L..docx - Word",
+"Percorso": "D:\\Lavori\\Alfa Impianti S.R.L.\\POS\\Attestati Alfa Impianti S.R.L..pdf",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-10T08:51:26",
+"Fine": "2027-02-10T08:56:26",
+"App": "OUTLOOK",
+"Titolo": "Posta in arrivo - info@safetia.it - Outlook",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-10T08:56:56",
+"Fine": "2027-02-10T08:57:01",
+"App": "msedge",
+"Titolo": "Amazon.it : offerte - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T08:57:01",
+"Fine": "2027-02-10T08:57:16",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T08:57:16",
+"Fine": "2027-02-10T08:57:24",
+"App": "AcroRd32",
+"Titolo": "Attestati Officina Verdi snc.pdf - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Officina Verdi snc\\Documenti\\appunti.txt",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-10T08:57:24",
+"Fine": "2027-02-10T09:27:24",
+"App": "OUTLOOK",
+"Titolo": "R: verbale corso - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T09:27:24",
+"Fine": "2027-02-10T09:27:27",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Studio Neri ss.dwg]",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-10T09:27:27",
+"Fine": "2027-02-10T09:57:27",
+"App": "msedge",
+"Titolo": "Intesa Sanpaolo home banking - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-10T10:17:27",
+"Fine": "2027-02-10T10:18:07",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T10:18:07",
+"Fine": "2027-02-10T11:18:07",
+"App": "msedge",
+"Titolo": "Eduplanweb - Anagrafiche aziende - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T11:19:17",
+"Fine": "2027-02-10T11:19:32",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-10T11:39:32",
+"Fine": "2027-02-10T12:39:32",
+"App": "EXCEL",
+"Titolo": "Relazione rumore Officina Verdi snc.docx - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T12:39:32",
+"Fine": "2027-02-10T12:39:37",
+"App": "WINWORD",
+"Titolo": "Verbale sopralluogo Az. Agricola Monte Bello.pdf - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T12:39:42",
+"Fine": "2027-02-10T13:39:42",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Az. Agricola Monte Bello.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T13:39:42",
+"Fine": "2027-02-10T14:39:42",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T14:39:42",
+"Fine": "2027-02-10T14:44:42",
+"App": "AcroRd32",
+"Titolo": "Attestati Officina Verdi snc.pdf - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T14:45:12",
+"Fine": "2027-02-10T15:00:12",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-10T15:00:12",
+"Fine": "2027-02-10T15:01:42",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T15:01:42",
+"Fine": "2027-02-10T15:01:50",
+"App": "msedge",
+"Titolo": "YouTube - Video divertenti - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-10T15:02:00",
+"Fine": "2027-02-10T15:32:00",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T15:38:40",
+"Fine": "2027-02-10T15:38:43",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T15:38:48",
+"Fine": "2027-02-10T15:43:48",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Az. Agricola Monte Bello.dwg]",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-10T15:43:53",
+"Fine": "2027-02-10T15:48:53",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T15:48:53",
+"Fine": "2027-02-10T15:49:08",
+"App": "EXCEL",
+"Titolo": "Planimetria evacuazione.dwg - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Ferri & Figli S.A.S.\\POS\\Registro presenze corso antincendio.xlsx",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-10T15:55:48",
+"Fine": "2027-02-10T15:56:03",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T15:56:13",
+"Fine": "2027-02-10T16:56:13",
+"App": "chrome",
+"Titolo": "YouTube - Video divertenti - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T16:56:13",
+"Fine": "2027-02-10T16:56:53",
+"App": "chrome",
+"Titolo": "Facebook - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T16:57:23",
+"Fine": "2027-02-10T16:57:48",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T16:58:58",
+"Fine": "2027-02-10T17:58:58",
+"App": "Teams",
+"Titolo": "Riunione con Coop. Sociale Arcobaleno SOC. COOP. A R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-10T18:00:08",
+"Fine": "2027-02-10T18:00:13",
+"App": "chrome",
+"Titolo": "LinkedIn - Safetia - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T18:00:23",
+"Fine": "2027-02-10T18:00:28",
+"App": "AcroRd32",
+"Titolo": "Slide corso RLS.pptx - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Studio Neri ss\\Corsi\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T18:20:28",
+"Fine": "2027-02-10T18:20:31",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T18:27:11",
+"Fine": "2027-02-10T18:27:19",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T18:47:19",
+"Fine": "2027-02-10T18:47:44",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T18:47:54",
+"Fine": "2027-02-10T19:02:54",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T19:03:24",
+"Fine": "2027-02-10T19:03:27",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T19:04:37",
+"Fine": "2027-02-10T19:04:42",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T19:04:42",
+"Fine": "2027-02-10T19:04:57",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T19:05:27",
+"Fine": "2027-02-10T20:05:27",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T20:05:57",
+"Fine": "2027-02-10T20:07:27",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-10T20:07:27",
+"Fine": "2027-02-10T20:07:42",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T20:07:42",
+"Fine": "2027-02-10T20:08:22",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T20:08:22",
+"Fine": "2027-02-10T20:23:22",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T20:23:22",
+"Fine": "2027-02-10T20:24:02",
+"App": "WINWORD",
+"Titolo": "Cartella1 - Word",
+"Percorso": "D:\\Lavori\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\Corsi\\appunti.txt",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-10T20:24:32",
+"Fine": "2027-02-10T21:24:32",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T21:24:32",
+"Fine": "2027-02-10T21:24:40",
+"App": "AcroRd32",
+"Titolo": "Slide corso RLS.pptx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-10T21:24:45",
+"Fine": "2027-02-10T21:25:00",
+"App": "msedge",
+"Titolo": "LinkedIn - Safetia - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T21:25:05",
+"Fine": "2027-02-10T21:25:13",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T21:25:18",
+"Fine": "2027-02-10T21:25:26",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T21:25:26",
+"Fine": "2027-02-10T21:25:31",
+"App": "chrome",
+"Titolo": "Google Meet - riunione con Pasticceria Dolce srl - Google Chrome",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-10T21:25:31",
+"Fine": "2027-02-10T21:25:34",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T21:45:34",
+"Fine": "2027-02-10T22:15:34",
+"App": "msedge",
+"Titolo": "Booking.com hotel Roma - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:16:04",
+"Fine": "2027-02-10T22:31:04",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:31:04",
+"Fine": "2027-02-10T22:46:04",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:46:04",
+"Fine": "2027-02-10T22:46:09",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:46:09",
+"Fine": "2027-02-10T22:46:24",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:46:29",
+"Fine": "2027-02-10T22:46:37",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:46:47",
+"Fine": "2027-02-10T22:46:55",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:47:05",
+"Fine": "2027-02-10T22:47:20",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T22:47:20",
+"Fine": "2027-02-10T23:02:20",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T23:09:00",
+"Fine": "2027-02-10T23:39:00",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SAFETIA SRL\\Corsi\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T23:39:10",
+"Fine": "2027-02-10T23:39:18",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-10T23:45:58",
+"Fine": "2027-02-10T23:46:01",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T00:06:01",
+"Fine": "2027-02-11T00:36:01",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-11T00:36:11",
+"Fine": "2027-02-11T00:41:11",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T00:41:16",
+"Fine": "2027-02-11T00:41:24",
+"App": "chrome",
+"Titolo": "Fascicolo sanitario elettronico - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T00:41:29",
+"Fine": "2027-02-11T01:11:29",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T01:11:29",
+"Fine": "2027-02-11T01:11:34",
+"App": "AcroRd32",
+"Titolo": "Attestati Ferri & Figli S.A.S..pdf - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Ferri & Figli S.A.S.\\Emergenza\\Preventivo Ferri & Figli S.A.S. rev.2.xlsx",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-11T01:12:44",
+"Fine": "2027-02-11T02:12:44",
+"App": "AcroRd32",
+"Titolo": "Verbale sopralluogo Coop. Sociale Arcobaleno SOC. COOP. A R.L..pdf - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\Download\\Verbale sopralluogo Coop. Sociale Arcobaleno SOC. COOP. A R.L..pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T02:12:49",
+"Fine": "2027-02-11T02:13:14",
+"App": "explorer",
+"Titolo": "Bianchi S.p.A.",
+"Percorso": "D:\\Lavori\\Bianchi S.p.A.\\POS\\Slide corso RLS.pptx",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-11T02:13:44",
+"Fine": "2027-02-11T02:28:44",
+"App": "AcroRd32",
+"Titolo": "Planimetria evacuazione.dwg - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Bianchi S.p.A.\\Corsi\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T02:35:24",
+"Fine": "2027-02-11T03:35:24",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T03:35:29",
+"Fine": "2027-02-11T03:35:54",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Alfa Impianti S.R.L..dwg]",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-11T03:36:04",
+"Fine": "2027-02-11T03:36:07",
+"App": "Teams",
+"Titolo": "Riunione con SAFETIA SRL | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T03:36:07",
+"Fine": "2027-02-11T04:36:07",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Az. Agricola Monte Bello.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T04:36:07",
+"Fine": "2027-02-11T04:36:15",
+"App": "chrome",
+"Titolo": "meteo.it previsioni - Google Chrome",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-11T04:36:20",
+"Fine": "2027-02-11T04:51:20",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T04:51:50",
+"Fine": "2027-02-11T05:06:50",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T05:07:20",
+"Fine": "2027-02-11T06:07:20",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T06:07:50",
+"Fine": "2027-02-11T06:09:20",
+"App": "explorer",
+"Titolo": "Ferri & Figli S.A.S.",
+"Percorso": "D:\\Lavori\\Ferri & Figli S.A.S.\\Download\\Planimetria evacuazione.dwg",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T06:09:20",
+"Fine": "2027-02-11T06:10:50",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T06:30:50",
+"Fine": "2027-02-11T06:30:58",
+"App": "msedge",
+"Titolo": "INAIL - Circolare n. 12 - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T06:32:08",
+"Fine": "2027-02-11T06:32:33",
+"App": "explorer",
+"Titolo": "SOCIETA' AGRICOLA Le Vigne",
+"Percorso": "D:\\Lavori\\SOCIETA' AGRICOLA Le Vigne\\POS\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T06:39:13",
+"Fine": "2027-02-11T06:39:21",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T06:40:31",
+"Fine": "2027-02-11T06:45:31",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-11T06:45:41",
+"Fine": "2027-02-11T07:00:41",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T07:01:11",
+"Fine": "2027-02-11T07:01:51",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T07:02:21",
+"Fine": "2027-02-11T07:02:46",
+"App": "OUTLOOK",
+"Titolo": "I: fattura n. 12 - Messaggio",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-11T07:02:56",
+"Fine": "2027-02-11T07:03:36",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T07:23:36",
+"Fine": "2027-02-11T07:23:39",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T07:23:39",
+"Fine": "2027-02-11T07:53:39",
+"App": "Teams",
+"Titolo": "Riunione con SOCIETA' AGRICOLA Le Vigne | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T07:53:39",
+"Fine": "2027-02-11T07:54:04",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T07:54:34",
+"Fine": "2027-02-11T07:55:14",
+"App": "WINWORD",
+"Titolo": "POS cantiere via Roma.docx - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T08:15:14",
+"Fine": "2027-02-11T08:20:14",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-11T08:20:14",
+"Fine": "2027-02-11T08:20:39",
+"App": "msedge",
+"Titolo": "Amazon.it : offerte - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-11T08:27:19",
+"Fine": "2027-02-11T08:27:44",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-11T08:28:14",
+"Fine": "2027-02-11T08:28:22",
+"App": "WINWORD",
+"Titolo": "Documento1 - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T08:28:52",
+"Fine": "2027-02-11T08:29:32",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T08:36:12",
+"Fine": "2027-02-11T09:36:12",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T09:36:12",
+"Fine": "2027-02-11T09:36:37",
+"App": "Teams",
+"Titolo": "Riunione con Alfa Impianti S.R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-11T09:37:47",
+"Fine": "2027-02-11T10:07:47",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T10:07:57",
+"Fine": "2027-02-11T10:08:02",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T10:08:32",
+"Fine": "2027-02-11T10:08:47",
+"App": "msedge",
+"Titolo": "INAIL - Circolare n. 12 - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T10:08:57",
+"Fine": "2027-02-11T11:08:57",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:15:37",
+"Fine": "2027-02-11T11:17:07",
+"App": "WINWORD",
+"Titolo": "Attestati Coop. Sociale Arcobaleno SOC. COOP. A R.L..pdf - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\Verbali\\Attestati Coop. Sociale Arcobaleno SOC. COOP. A R.L..pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:17:12",
+"Fine": "2027-02-11T11:17:27",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:18:37",
+"Fine": "2027-02-11T11:19:02",
+"App": "explorer",
+"Titolo": "SAFETIA SRL",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SAFETIA SRL\\Verbali\\Registro presenze corso antincendio.xlsx",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-11T11:19:07",
+"Fine": "2027-02-11T12:19:07",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-11T12:19:17",
+"Fine": "2027-02-11T12:19:20",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T12:20:30",
+"Fine": "2027-02-11T13:20:30",
+"App": "AcroRd32",
+"Titolo": "Documento1 - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-11T13:21:40",
+"Fine": "2027-02-11T13:26:40",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T13:26:40",
+"Fine": "2027-02-11T13:56:40",
+"App": "OUTLOOK",
+"Titolo": "FW: documenti SAFETIA SRL - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-11T13:57:10",
+"Fine": "2027-02-11T13:57:15",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T13:57:15",
+"Fine": "2027-02-11T14:27:15",
+"App": "Teams",
+"Titolo": "Riunione con Studio Neri ss | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:27:15",
+"Fine": "2027-02-11T14:42:15",
+"App": "AcroRd32",
+"Titolo": "Preventivo Officina Verdi snc rev.2.xlsx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:42:15",
+"Fine": "2027-02-11T14:42:20",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:42:50",
+"Fine": "2027-02-11T14:42:58",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:43:08",
+"Fine": "2027-02-11T14:44:38",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-11T14:44:48",
+"Fine": "2027-02-11T14:46:18",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Coop. Sociale Arcobaleno SOC. COOP. A R.L..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:46:23",
+"Fine": "2027-02-11T15:16:23",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:16:23",
+"Fine": "2027-02-11T15:16:26",
+"App": "explorer",
+"Titolo": "Pasticceria Dolce srl",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\DVR\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:17:36",
+"Fine": "2027-02-11T15:18:16",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:38:16",
+"Fine": "2027-02-11T15:38:21",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:58:21",
+"Fine": "2027-02-11T15:58:36",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-11T15:58:36",
+"Fine": "2027-02-11T15:59:16",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:59:26",
+"Fine": "2027-02-11T15:59:51",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:59:51",
+"Fine": "2027-02-11T16:00:06",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T16:00:16",
+"Fine": "2027-02-11T16:05:16",
+"App": "EXCEL",
+"Titolo": "Preventivo Officina Verdi snc rev.2.xlsx - Excel",
+"Percorso": "D:\\Lavori\\Officina Verdi snc\\Corsi\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T16:05:16",
+"Fine": "2027-02-11T16:05:24",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T16:05:34",
+"Fine": "2027-02-11T17:05:34",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T17:05:34",
+"Fine": "2027-02-11T18:05:34",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-11T18:05:39",
+"Fine": "2027-02-11T18:05:42",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:05:47",
+"Fine": "2027-02-11T18:10:47",
+"App": "WINWORD",
+"Titolo": "POS cantiere via Roma.docx - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:11:57",
+"Fine": "2027-02-11T18:16:57",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:16:57",
+"Fine": "2027-02-11T18:18:27",
+"App": "Teams",
+"Titolo": "Riunione con SOCIETA' AGRICOLA Le Vigne | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:25:07",
+"Fine": "2027-02-11T18:25:15",
+"App": "OUTLOOK",
+"Titolo": "Offerta Pasticceria Dolce srl - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:25:15",
+"Fine": "2027-02-11T18:25:23",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:25:23",
+"Fine": "2027-02-11T18:25:31",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:26:41",
+"Fine": "2027-02-11T18:31:41",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:51:41",
+"Fine": "2027-02-11T18:53:11",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-11T18:59:51",
+"Fine": "2027-02-11T19:14:51",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SAFETIA SRL\\Emergenza\\Relazione rumore SAFETIA SRL.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T19:16:01",
+"Fine": "2027-02-11T19:31:01",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-11T19:31:01",
+"Fine": "2027-02-11T19:32:31",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T19:32:31",
+"Fine": "2027-02-11T20:02:31",
+"App": "WINWORD",
+"Titolo": "Registro presenze corso antincendio.xlsx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SAFETIA SRL\\Verbali\\DVR SAFETIA SRL.docx",
+"Cliente": "SAFETIA SRL"
+}
+],
+"Manuali": [
+{
+"Id": "M0",
+"Inizio": "2027-02-11T07:27:01",
+"Fine": "2027-02-11T07:42:01",
+"RS": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Attivita": "Ricerca su amazon",
+"Documenti": "",
+"Tipo": "Telefonata ricevuta",
+"Percorsi": "",
+"Capo": "SI",
+"Priorita": "C",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+}
+],
+"Esclusioni": [
+{
+"Inizio": "2027-02-11T09:57:03",
+"Fine": "2027-02-11T10:07:03"
+}
+],
+"Piani": [],
+"Max": 5
+},
+"Report del {Data} per {nome}\n<b>prova</b> & co.",
+"Rossi Mario",
+{
+"officina verdi snc": 3600.0,
+"studio neri ss": 7200.5
+},
+{
+"alfa impianti s.r.l.": 2.0,
+"societa' agricola le vigne": 1.5,
+"bianchi s.p.a.": 2.0
+},
+[
+{
+"DataOra": "2026-11-01T18:00",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-01 Diario del giorno - Rossi",
+"Righe": "0",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+},
+{
+"DataOra": "2026-11-02T18:01",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-02 Diario del giorno - Rossi",
+"Righe": "1",
+"Allegato": "x.xlsx",
+"Esito": "Bozza aperta"
+}
+]
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-11T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-11T08:08:25",
+"Fine": "2027-02-11T08:08:30",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T08:28:30",
+"Fine": "2027-02-11T08:58:30",
+"App": "chrome",
+"Titolo": "PuntoSicuro - quesiti - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T08:58:40",
+"Fine": "2027-02-11T08:58:55",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T08:58:55",
+"Fine": "2027-02-11T08:59:03",
+"App": "AcroRd32",
+"Titolo": "Slide corso RLS.pptx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T08:59:03",
+"Fine": "2027-02-11T08:59:43",
+"App": "Teams",
+"Titolo": "Riunione con Pasticceria Dolce srl | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-11T08:59:43",
+"Fine": "2027-02-11T09:01:13",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-11T09:01:18",
+"Fine": "2027-02-11T09:06:18",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T09:06:48",
+"Fine": "2027-02-11T09:11:48",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Pasticceria Dolce srl.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T09:12:58",
+"Fine": "2027-02-11T10:12:58",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T10:12:58",
+"Fine": "2027-02-11T11:12:58",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:13:08",
+"Fine": "2027-02-11T11:13:48",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:33:48",
+"Fine": "2027-02-11T11:48:48",
+"App": "AcroRd32",
+"Titolo": "Relazione rumore ROSSI COSTRUZIONI SRL.docx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:48:48",
+"Fine": "2027-02-11T11:49:13",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:55:53",
+"Fine": "2027-02-11T11:56:08",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:56:08",
+"Fine": "2027-02-11T11:56:16",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-11T11:56:46",
+"Fine": "2027-02-11T11:57:01",
+"App": "EXCEL",
+"Titolo": "DVR Az. Agricola Monte Bello.docx - Excel",
+"Percorso": "D:\\Lavori\\Az. Agricola Monte Bello\\Documenti\\Preventivo Az. Agricola Monte Bello rev.2.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T11:57:01",
+"Fine": "2027-02-11T12:12:01",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T12:12:01",
+"Fine": "2027-02-11T13:12:01",
+"App": "OUTLOOK",
+"Titolo": "R: verbale corso - Messaggio",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-11T13:13:11",
+"Fine": "2027-02-11T13:13:51",
+"App": "chrome",
+"Titolo": "meteo.it previsioni - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T13:13:51",
+"Fine": "2027-02-11T13:43:51",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T13:44:21",
+"Fine": "2027-02-11T13:45:51",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\Lavori\\SAFETIA SRL\\Download\\DVR SAFETIA SRL.docx",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-11T13:46:01",
+"Fine": "2027-02-11T13:46:04",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Ferri & Figli S.A.S..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T13:46:04",
+"Fine": "2027-02-11T14:16:04",
+"App": "OUTLOOK",
+"Titolo": "R: verbale corso - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:22:44",
+"Fine": "2027-02-11T14:27:44",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:28:14",
+"Fine": "2027-02-11T14:28:19",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-11T14:28:24",
+"Fine": "2027-02-11T14:29:04",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-11T14:29:04",
+"Fine": "2027-02-11T14:44:04",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T14:44:14",
+"Fine": "2027-02-11T14:44:29",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:04:29",
+"Fine": "2027-02-11T15:09:29",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T15:29:29",
+"Fine": "2027-02-11T15:59:29",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T16:19:29",
+"Fine": "2027-02-11T16:20:59",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T16:40:59",
+"Fine": "2027-02-11T16:55:59",
+"App": "OUTLOOK",
+"Titolo": "I: fattura n. 12 - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T17:02:39",
+"Fine": "2027-02-11T17:07:39",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Pasticceria Dolce srl - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T17:07:49",
+"Fine": "2027-02-11T17:07:52",
+"App": "OUTLOOK",
+"Titolo": "I: fattura n. 12 - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T17:07:57",
+"Fine": "2027-02-11T17:22:57",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T17:42:57",
+"Fine": "2027-02-11T17:43:02",
+"App": "msedge",
+"Titolo": "Gmail - Posta in arrivo (3) - mario.rossi@gmail.com - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T17:43:02",
+"Fine": "2027-02-11T17:43:42",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:03:42",
+"Fine": "2027-02-11T18:33:42",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T18:34:52",
+"Fine": "2027-02-11T19:04:52",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T19:24:52",
+"Fine": "2027-02-11T19:54:52",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T19:54:52",
+"Fine": "2027-02-11T19:54:55",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T19:54:55",
+"Fine": "2027-02-11T19:55:20",
+"App": "AcroRd32",
+"Titolo": "appunti.txt - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T19:55:20",
+"Fine": "2027-02-11T19:56:50",
+"App": "AcroRd32",
+"Titolo": "Relazione rumore Coop. Sociale Arcobaleno SOC. COOP. A R.L..docx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-11T19:56:55",
+"Fine": "2027-02-11T20:26:55",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-11T20:33:35",
+"Fine": "2027-02-11T20:38:35",
+"App": "EXCEL",
+"Titolo": "Attestati Pasticceria Dolce srl.pdf - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\Download\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T20:39:45",
+"Fine": "2027-02-11T20:40:00",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T20:40:30",
+"Fine": "2027-02-11T20:40:33",
+"App": "explorer",
+"Titolo": "Ferri & Figli S.A.S.",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Ferri & Figli S.A.S.\\Preventivi\\Verbale sopralluogo Ferri & Figli S.A.S..pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T20:40:33",
+"Fine": "2027-02-11T21:10:33",
+"App": "chrome",
+"Titolo": "webmail: info@ditta-esterna.it - Messaggio - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T21:10:33",
+"Fine": "2027-02-11T21:25:33",
+"App": "OUTLOOK",
+"Titolo": "Senza titolo - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T21:25:38",
+"Fine": "2027-02-11T21:25:41",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SAFETIA SRL.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T21:26:11",
+"Fine": "2027-02-11T21:26:26",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T21:26:36",
+"Fine": "2027-02-11T21:26:39",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-11T21:46:39",
+"Fine": "2027-02-11T22:16:39",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-11T22:23:19",
+"Fine": "2027-02-11T22:23:24",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T22:30:04",
+"Fine": "2027-02-11T22:30:19",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T22:30:19",
+"Fine": "2027-02-11T22:31:49",
+"App": "chrome",
+"Titolo": "Invitalia bando voucher - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T22:32:19",
+"Fine": "2027-02-11T22:32:27",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T22:39:07",
+"Fine": "2027-02-11T22:39:32",
+"App": "msedge",
+"Titolo": "Invitalia bando voucher - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-11T22:40:02",
+"Fine": "2027-02-11T22:40:10",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T22:40:40",
+"Fine": "2027-02-11T22:55:40",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T23:02:20",
+"Fine": "2027-02-11T23:02:35",
+"App": "msedge",
+"Titolo": "Booking.com hotel Roma - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-11T23:03:45",
+"Fine": "2027-02-11T23:18:45",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-11T23:18:45",
+"Fine": "2027-02-11T23:48:45",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-12T00:08:45",
+"Fine": "2027-02-12T01:08:45",
+"App": "msedge",
+"Titolo": "Fascicolo sanitario elettronico - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-12T01:28:45",
+"Fine": "2027-02-12T01:29:10",
+"App": "OUTLOOK",
+"Titolo": "Offerta Alfa Impianti S.R.L. - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T01:29:10",
+"Fine": "2027-02-12T01:29:13",
+"App": "explorer",
+"Titolo": "Pasticceria Dolce srl",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\DVR\\DVR Pasticceria Dolce srl.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T01:29:13",
+"Fine": "2027-02-12T01:29:18",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T01:29:18",
+"Fine": "2027-02-12T01:34:18",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T01:35:28",
+"Fine": "2027-02-12T01:50:28",
+"App": "EXCEL",
+"Titolo": "POS cantiere via Roma.docx - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T01:50:58",
+"Fine": "2027-02-12T01:51:03",
+"App": "AcroRd32",
+"Titolo": "POS cantiere via Roma.docx - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\Preventivi\\DVR Pasticceria Dolce srl.docx",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-12T01:57:43",
+"Fine": "2027-02-12T01:57:46",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-12T01:58:56",
+"Fine": "2027-02-12T01:59:21",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\Lavori\\Officina Verdi snc\\Documenti\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T02:19:21",
+"Fine": "2027-02-12T02:19:29",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T02:19:29",
+"Fine": "2027-02-12T02:20:09",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T02:26:49",
+"Fine": "2027-02-12T02:56:49",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Az. Agricola Monte Bello.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T02:56:49",
+"Fine": "2027-02-12T02:57:14",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-12T03:17:14",
+"Fine": "2027-02-12T03:17:29",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T03:17:34",
+"Fine": "2027-02-12T04:17:34",
+"App": "WINWORD",
+"Titolo": "Registro presenze corso antincendio.xlsx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\ROSSI COSTRUZIONI SRL\\Corsi\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T04:17:34",
+"Fine": "2027-02-12T04:19:04",
+"App": "AcroRd32",
+"Titolo": "Documento1 - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Officina Verdi snc\\Verbali\\Attestati Officina Verdi snc.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T04:19:09",
+"Fine": "2027-02-12T04:19:12",
+"App": "msedge",
+"Titolo": "Intesa Sanpaolo home banking - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-12T04:19:12",
+"Fine": "2027-02-12T04:34:12",
+"App": "EXCEL",
+"Titolo": "Planimetria evacuazione.dwg - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T04:34:12",
+"Fine": "2027-02-12T04:35:42",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T04:55:42",
+"Fine": "2027-02-12T04:56:07",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T04:56:12",
+"Fine": "2027-02-12T04:56:52",
+"App": "chrome",
+"Titolo": "Normattiva - Decreto legislativo 81/2008 - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T04:56:57",
+"Fine": "2027-02-12T05:01:57",
+"App": "WINWORD",
+"Titolo": "Cartella1 - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SAFETIA SRL\\Documenti\\Relazione rumore SAFETIA SRL.docx",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-12T05:01:57",
+"Fine": "2027-02-12T05:02:05",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T05:02:35",
+"Fine": "2027-02-12T05:03:15",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-12T05:03:25",
+"Fine": "2027-02-12T05:03:40",
+"App": "EXCEL",
+"Titolo": "DVR Officina Verdi snc.docx - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T05:03:40",
+"Fine": "2027-02-12T05:08:40",
+"App": "AcroRd32",
+"Titolo": "Cartella1 - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\ROSSI COSTRUZIONI SRL\\POS\\Verbale sopralluogo ROSSI COSTRUZIONI SRL.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T05:08:40",
+"Fine": "2027-02-12T06:08:40",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T06:08:50",
+"Fine": "2027-02-12T06:09:15",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T06:29:15",
+"Fine": "2027-02-12T06:30:45",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T06:30:45",
+"Fine": "2027-02-12T06:31:00",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T06:51:00",
+"Fine": "2027-02-12T06:56:00",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T06:56:00",
+"Fine": "2027-02-12T06:56:40",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T06:56:40",
+"Fine": "2027-02-12T06:58:10",
+"App": "chrome",
+"Titolo": "YouTube - Video divertenti - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T06:58:15",
+"Fine": "2027-02-12T07:13:15",
+"App": "chrome",
+"Titolo": "LinkedIn - Safetia - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T07:13:15",
+"Fine": "2027-02-12T07:13:40",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T07:13:45",
+"Fine": "2027-02-12T07:14:00",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T07:34:00",
+"Fine": "2027-02-12T08:04:00",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "D:\\Lavori\\Alfa Impianti S.R.L.\\POS\\POS cantiere via Roma.docx",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-12T08:04:00",
+"Fine": "2027-02-12T08:34:00",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-12T08:40:40",
+"Fine": "2027-02-12T08:41:05",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-12T08:41:15",
+"Fine": "2027-02-12T09:11:15",
+"App": "chrome",
+"Titolo": "meteo.it previsioni - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T09:11:45",
+"Fine": "2027-02-12T09:41:45",
+"App": "msedge",
+"Titolo": "INAIL - Circolare n. 12 - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T09:41:45",
+"Fine": "2027-02-12T10:41:45",
+"App": "chrome",
+"Titolo": "Booking.com hotel Roma - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T10:41:45",
+"Fine": "2027-02-12T11:11:45",
+"App": "EXCEL",
+"Titolo": "Attestati Studio Neri ss.pdf - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Studio Neri ss\\Documenti\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T11:11:45",
+"Fine": "2027-02-12T11:12:00",
+"App": "OUTLOOK",
+"Titolo": "I: fattura n. 12 - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T11:12:05",
+"Fine": "2027-02-12T11:27:05",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T11:27:05",
+"Fine": "2027-02-12T11:28:35",
+"App": "msedge",
+"Titolo": "LinkedIn - Safetia - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T11:29:05",
+"Fine": "2027-02-12T11:29:08",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-12T11:29:38",
+"Fine": "2027-02-12T12:29:38",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T12:29:38",
+"Fine": "2027-02-12T13:29:38",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-12T13:29:38",
+"Fine": "2027-02-12T13:29:53",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SAFETIA SRL.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T13:29:53",
+"Fine": "2027-02-12T14:29:53",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T14:29:53",
+"Fine": "2027-02-12T14:30:08",
+"App": "chrome",
+"Titolo": "Odoo - Preventivi - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T14:30:08",
+"Fine": "2027-02-12T14:31:38",
+"App": "WINWORD",
+"Titolo": "Slide corso RLS.pptx - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T14:31:48",
+"Fine": "2027-02-12T14:32:03",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T14:32:13",
+"Fine": "2027-02-12T14:32:28",
+"App": "msedge",
+"Titolo": "PuntoSicuro - quesiti - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T14:32:33",
+"Fine": "2027-02-12T14:47:33",
+"App": "Teams",
+"Titolo": "Riunione con Bianchi S.p.A. | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-12T14:48:03",
+"Fine": "2027-02-12T15:48:03",
+"App": "WINWORD",
+"Titolo": "Cartella1 - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:48:13",
+"Fine": "2027-02-12T15:49:43",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-12T15:49:43",
+"Fine": "2027-02-12T16:19:43",
+"App": "EXCEL",
+"Titolo": "Cartella1 - Excel",
+"Percorso": "",
+"Cliente": ""
+}
+],
+"Manuali": [
+{
+"Id": "M0",
+"Inizio": "2027-02-11T08:55:35",
+"Fine": "2027-02-11T09:10:35",
+"RS": "Officina Verdi snc",
+"Attivita": "Riunione interna",
+"Documenti": "",
+"Tipo": "Varie",
+"Percorsi": "",
+"Capo": "NO",
+"Priorita": "C",
+"Piano": "P1",
+"Approvata": "SI",
+"Luogo": ""
+},
+{
+"Id": "M1",
+"Inizio": "2027-02-11T08:08:01",
+"Fine": "2027-02-11T08:23:01",
+"RS": "ROSSI COSTRUZIONI SRL",
+"Attivita": "Pausa pranzo",
+"Documenti": "",
+"Tipo": "Varie",
+"Percorsi": "",
+"Capo": "SI",
+"Priorita": "C",
+"Piano": "P1",
+"Approvata": "",
+"Luogo": ""
+}
+],
+"Esclusioni": [
+{
+"Inizio": "2027-02-12T01:50:27",
+"Fine": "2027-02-12T02:00:27"
+}
+],
+"Piani": [
+{
+"Id": "P0",
+"Priorita": "B",
+"RS": "Pasticceria Dolce srl",
+"Attivita": "Pianificata 0",
+"Presunto": "90",
+"Stato": "Eliminata",
+"Tipo": "Preventivi e offerte"
+}
+],
+"Max": 20
+},
+"Report del {Data} per {nome}\n<b>prova</b> & co.",
+"Rossi Mario",
+{
+"studio neri ss": 3600.0,
+"coop. sociale arcobaleno soc. coop. a r.l.": 7200.5
+},
+{
+"societa' agricola le vigne": 2.0,
+"rossi costruzioni srl": 40.0,
+"ferri & figli s.a.s.": 2.0
+},
+[
+{
+"DataOra": "2026-11-01T18:00",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-01 Diario del giorno - Rossi",
+"Righe": "0",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+},
+{
+"DataOra": "2026-11-02T18:01",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-02 Diario del giorno - Rossi",
+"Righe": "1",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+}
+]
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-12T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-12T08:42:08",
+"Fine": "2027-02-12T08:42:13",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Az. Agricola Monte Bello.dwg]",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-12T09:02:13",
+"Fine": "2027-02-12T10:02:13",
+"App": "AcroRd32",
+"Titolo": "DVR SAFETIA SRL.docx - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SAFETIA SRL\\Download\\DVR SAFETIA SRL.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T10:02:13",
+"Fine": "2027-02-12T10:32:13",
+"App": "explorer",
+"Titolo": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\Preventivi\\POS cantiere via Roma.docx",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-12T10:32:13",
+"Fine": "2027-02-12T10:33:43",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T10:33:43",
+"Fine": "2027-02-12T10:34:08",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T10:34:08",
+"Fine": "2027-02-12T10:34:16",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T10:34:16",
+"Fine": "2027-02-12T10:34:31",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T10:34:41",
+"Fine": "2027-02-12T10:34:49",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-12T10:34:59",
+"Fine": "2027-02-12T10:35:04",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-12T10:41:44",
+"Fine": "2027-02-12T11:41:44",
+"App": "AcroRd32",
+"Titolo": "Preventivo Bianchi S.p.A. rev.2.xlsx - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Bianchi S.p.A.\\Download\\DVR Bianchi S.p.A..docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T11:48:24",
+"Fine": "2027-02-12T12:48:24",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "D:\\Lavori\\Officina Verdi snc\\POS\\Planimetria evacuazione.dwg",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-12T12:48:34",
+"Fine": "2027-02-12T12:48:39",
+"App": "msedge",
+"Titolo": "Facebook - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-12T12:48:44",
+"Fine": "2027-02-12T13:48:44",
+"App": "chrome",
+"Titolo": "Facebook - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T13:48:49",
+"Fine": "2027-02-12T14:48:49",
+"App": "WINWORD",
+"Titolo": "Attestati Bianchi S.p.A..pdf - Word",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-12T14:48:49",
+"Fine": "2027-02-12T14:49:14",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-12T14:49:44",
+"Fine": "2027-02-12T14:50:24",
+"App": "msedge",
+"Titolo": "LinkedIn - Safetia - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-12T14:50:54",
+"Fine": "2027-02-12T14:50:57",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-12T14:50:57",
+"Fine": "2027-02-12T14:52:27",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T14:53:37",
+"Fine": "2027-02-12T14:53:42",
+"App": "AcroRd32",
+"Titolo": "DVR Alfa Impianti S.R.L..docx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T14:53:52",
+"Fine": "2027-02-12T15:08:52",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:10:02",
+"Fine": "2027-02-12T15:10:42",
+"App": "EXCEL",
+"Titolo": "Verbale sopralluogo Pasticceria Dolce srl.pdf - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\Verbali\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:10:52",
+"Fine": "2027-02-12T15:11:00",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:11:30",
+"Fine": "2027-02-12T15:11:55",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:12:25",
+"Fine": "2027-02-12T15:17:25",
+"App": "AcroRd32",
+"Titolo": "Planimetria evacuazione.dwg - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Bianchi S.p.A.\\POS\\DVR Bianchi S.p.A..docx",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-12T15:17:35",
+"Fine": "2027-02-12T15:17:50",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\Lavori\\Officina Verdi snc\\POS\\DVR Officina Verdi snc.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:18:20",
+"Fine": "2027-02-12T15:18:25",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:38:25",
+"Fine": "2027-02-12T15:43:25",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T15:43:25",
+"Fine": "2027-02-12T16:43:25",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T16:43:35",
+"Fine": "2027-02-12T16:58:35",
+"App": "WINWORD",
+"Titolo": "Attestati Pasticceria Dolce srl.pdf - Word",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-12T17:18:35",
+"Fine": "2027-02-12T17:48:35",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T17:48:35",
+"Fine": "2027-02-12T17:49:00",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria ROSSI COSTRUZIONI SRL.dwg]",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-12T17:49:00",
+"Fine": "2027-02-12T17:49:40",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:09:40",
+"Fine": "2027-02-12T18:10:20",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:17:00",
+"Fine": "2027-02-12T18:17:40",
+"App": "WINWORD",
+"Titolo": "Slide corso RLS.pptx - Word",
+"Percorso": "D:\\Lavori\\SOCIETA' AGRICOLA Le Vigne\\Corsi\\Verbale sopralluogo SOCIETA' AGRICOLA Le Vigne.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:18:50",
+"Fine": "2027-02-12T18:18:58",
+"App": "msedge",
+"Titolo": "Google Meet - riunione con ROSSI COSTRUZIONI SRL - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:19:03",
+"Fine": "2027-02-12T18:34:03",
+"App": "Teams",
+"Titolo": "Riunione con Pasticceria Dolce srl | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:40:43",
+"Fine": "2027-02-12T18:41:23",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:41:23",
+"Fine": "2027-02-12T18:42:53",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-12T18:42:58",
+"Fine": "2027-02-12T18:43:06",
+"App": "OUTLOOK",
+"Titolo": "Senza titolo - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:43:06",
+"Fine": "2027-02-12T18:44:36",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T18:44:36",
+"Fine": "2027-02-12T19:14:36",
+"App": "chrome",
+"Titolo": "Odoo - Preventivi - Google Chrome",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-12T19:34:36",
+"Fine": "2027-02-12T20:04:36",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T20:04:36",
+"Fine": "2027-02-12T20:09:36",
+"App": "msedge",
+"Titolo": "Facebook - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T20:10:46",
+"Fine": "2027-02-12T20:10:49",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-12T20:10:49",
+"Fine": "2027-02-12T20:25:49",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T20:25:54",
+"Fine": "2027-02-12T20:26:34",
+"App": "Teams",
+"Titolo": "Riunione con Coop. Sociale Arcobaleno SOC. COOP. A R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-12T20:46:34",
+"Fine": "2027-02-12T20:46:59",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T20:53:39",
+"Fine": "2027-02-12T20:54:04",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Alfa Impianti S.R.L..dwg]",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-12T20:54:34",
+"Fine": "2027-02-12T20:54:49",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Bianchi S.p.A. - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T20:54:54",
+"Fine": "2027-02-12T21:24:54",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T21:26:04",
+"Fine": "2027-02-12T21:31:04",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-12T21:31:09",
+"Fine": "2027-02-12T21:31:49",
+"App": "chrome",
+"Titolo": "Zoom Meeting - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T21:31:59",
+"Fine": "2027-02-12T21:33:29",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T21:40:09",
+"Fine": "2027-02-12T21:40:12",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-12T21:40:17",
+"Fine": "2027-02-12T21:40:32",
+"App": "msedge",
+"Titolo": "Sky Sport news - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T21:40:32",
+"Fine": "2027-02-12T21:55:32",
+"App": "chrome",
+"Titolo": "Odoo - Preventivi - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T21:55:32",
+"Fine": "2027-02-12T21:57:02",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T21:57:07",
+"Fine": "2027-02-12T22:27:07",
+"App": "chrome",
+"Titolo": "Eduplanweb - Anagrafiche aziende - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T22:47:07",
+"Fine": "2027-02-12T23:02:07",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-12T23:08:47",
+"Fine": "2027-02-12T23:08:52",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:08:57",
+"Fine": "2027-02-12T23:10:27",
+"App": "msedge",
+"Titolo": "Zoom Meeting - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:10:32",
+"Fine": "2027-02-12T23:10:57",
+"App": "msedge",
+"Titolo": "Amazon.it : offerte - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:10:57",
+"Fine": "2027-02-12T23:11:02",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:11:32",
+"Fine": "2027-02-12T23:11:57",
+"App": "OUTLOOK",
+"Titolo": "FW: documenti Az. Agricola Monte Bello - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:12:27",
+"Fine": "2027-02-12T23:12:32",
+"App": "explorer",
+"Titolo": "SOCIETA' AGRICOLA Le Vigne",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:19:12",
+"Fine": "2027-02-12T23:19:37",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Az. Agricola Monte Bello.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:19:37",
+"Fine": "2027-02-12T23:24:37",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-12T23:44:37",
+"Fine": "2027-02-13T00:14:37",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T00:14:37",
+"Fine": "2027-02-13T00:16:07",
+"App": "chrome",
+"Titolo": "Booking.com hotel Roma - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T00:16:07",
+"Fine": "2027-02-13T00:31:07",
+"App": "AcroRd32",
+"Titolo": "Cartella1 - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T00:31:17",
+"Fine": "2027-02-13T01:01:17",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:01:17",
+"Fine": "2027-02-13T01:01:42",
+"App": "WINWORD",
+"Titolo": "DVR Studio Neri ss.docx - Word",
+"Percorso": "D:\\Lavori\\Studio Neri ss\\Download\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:02:52",
+"Fine": "2027-02-13T01:02:55",
+"App": "chrome",
+"Titolo": "YouTube - Video divertenti - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:09:35",
+"Fine": "2027-02-13T01:14:35",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:15:45",
+"Fine": "2027-02-13T01:15:53",
+"App": "OUTLOOK",
+"Titolo": "I: fattura n. 12 - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:15:53",
+"Fine": "2027-02-13T01:16:01",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:16:31",
+"Fine": "2027-02-13T01:18:01",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Ferri & Figli S.A.S..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:18:01",
+"Fine": "2027-02-13T01:18:09",
+"App": "AcroRd32",
+"Titolo": "Cartella1 - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\Preventivi\\Attestati Pasticceria Dolce srl.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:18:19",
+"Fine": "2027-02-13T01:18:22",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:18:32",
+"Fine": "2027-02-13T01:18:37",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:18:37",
+"Fine": "2027-02-13T01:23:37",
+"App": "AcroRd32",
+"Titolo": "Slide corso RLS.pptx - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Pasticceria Dolce srl\\Verbali\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:24:07",
+"Fine": "2027-02-13T01:24:15",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-13T01:25:25",
+"Fine": "2027-02-13T01:55:25",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T01:55:35",
+"Fine": "2027-02-13T02:55:35",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T02:56:05",
+"Fine": "2027-02-13T02:56:08",
+"App": "OUTLOOK",
+"Titolo": "Posta in arrivo - info@safetia.it - Outlook",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-13T02:56:18",
+"Fine": "2027-02-13T03:01:18",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-13T03:01:18",
+"Fine": "2027-02-13T03:16:18",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-13T03:22:58",
+"Fine": "2027-02-13T03:24:28",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T03:25:38",
+"Fine": "2027-02-13T03:25:46",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-13T03:32:26",
+"Fine": "2027-02-13T03:32:34",
+"App": "explorer",
+"Titolo": "Alfa Impianti S.R.L.",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T03:33:44",
+"Fine": "2027-02-13T04:33:44",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T04:34:14",
+"Fine": "2027-02-13T05:04:14",
+"App": "AcroRd32",
+"Titolo": "DVR Officina Verdi snc.docx - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Officina Verdi snc\\POS\\Verbale sopralluogo Officina Verdi snc.pdf",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-13T05:04:14",
+"Fine": "2027-02-13T06:04:14",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:04:14",
+"Fine": "2027-02-13T06:04:17",
+"App": "AcroRd32",
+"Titolo": "Relazione rumore SOCIETA' AGRICOLA Le Vigne.docx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:04:27",
+"Fine": "2027-02-13T06:04:42",
+"App": "chrome",
+"Titolo": "Normattiva - Decreto legislativo 81/2008 - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:04:42",
+"Fine": "2027-02-13T06:05:22",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:05:32",
+"Fine": "2027-02-13T06:05:40",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Ferri & Figli S.A.S.\\Documenti\\Relazione rumore Ferri & Figli S.A.S..docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:05:40",
+"Fine": "2027-02-13T06:06:20",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Studio Neri ss - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-13T06:13:00",
+"Fine": "2027-02-13T06:13:03",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:33:03",
+"Fine": "2027-02-13T06:34:33",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:34:33",
+"Fine": "2027-02-13T06:39:33",
+"App": "Teams",
+"Titolo": "Riunione con ROSSI COSTRUZIONI SRL | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T06:39:38",
+"Fine": "2027-02-13T07:39:38",
+"App": "WINWORD",
+"Titolo": "Preventivo Coop. Sociale Arcobaleno SOC. COOP. A R.L. rev.2.xlsx - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\POS\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T07:46:18",
+"Fine": "2027-02-13T07:47:48",
+"App": "EXCEL",
+"Titolo": "Cartella1 - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SOCIETA' AGRICOLA Le Vigne\\Verbali\\Documento1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T07:47:48",
+"Fine": "2027-02-13T07:47:51",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T07:47:56",
+"Fine": "2027-02-13T07:48:01",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-13T07:48:31",
+"Fine": "2027-02-13T07:48:36",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T07:48:36",
+"Fine": "2027-02-13T07:49:01",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-13T08:09:01",
+"Fine": "2027-02-13T08:10:31",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Pasticceria Dolce srl\\Verbali\\Slide corso RLS.pptx",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-13T08:11:01",
+"Fine": "2027-02-13T08:11:06",
+"App": "AcroRd32",
+"Titolo": "Cartella1 - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Alfa Impianti S.R.L.\\Corsi\\Documento1",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-13T08:11:36",
+"Fine": "2027-02-13T08:41:36",
+"App": "msedge",
+"Titolo": "LinkedIn - Safetia - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T08:41:36",
+"Fine": "2027-02-13T08:46:36",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T08:46:36",
+"Fine": "2027-02-13T08:51:36",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-13T08:51:36",
+"Fine": "2027-02-13T09:21:36",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:22:46",
+"Fine": "2027-02-13T09:23:01",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:23:11",
+"Fine": "2027-02-13T09:23:26",
+"App": "EXCEL",
+"Titolo": "Registro presenze corso antincendio.xlsx - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\Emergenza\\appunti.txt",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-13T09:24:36",
+"Fine": "2027-02-13T09:24:41",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:25:51",
+"Fine": "2027-02-13T09:55:51",
+"App": "WINWORD",
+"Titolo": "POS cantiere via Roma.docx - Word",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-13T09:56:01",
+"Fine": "2027-02-13T09:56:04",
+"App": "EXCEL",
+"Titolo": "Cartella1 - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:56:34",
+"Fine": "2027-02-13T09:56:59",
+"App": "AcroRd32",
+"Titolo": "Cartella1 - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Pasticceria Dolce srl\\POS\\Preventivo Pasticceria Dolce srl rev.2.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:56:59",
+"Fine": "2027-02-13T10:56:59",
+"App": "explorer",
+"Titolo": "Az. Agricola Monte Bello",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Az. Agricola Monte Bello\\DVR\\Documento1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T10:57:29",
+"Fine": "2027-02-13T10:58:09",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-13T10:59:19",
+"Fine": "2027-02-13T10:59:34",
+"App": "msedge",
+"Titolo": "Facebook - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:06:14",
+"Fine": "2027-02-13T11:06:29",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:26:29",
+"Fine": "2027-02-13T11:26:32",
+"App": "explorer",
+"Titolo": "SAFETIA SRL",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-13T11:27:42",
+"Fine": "2027-02-13T11:29:12",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:30:22",
+"Fine": "2027-02-13T11:30:37",
+"App": "chrome",
+"Titolo": "Invitalia bando voucher - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:30:47",
+"Fine": "2027-02-13T11:31:27",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:31:57",
+"Fine": "2027-02-13T11:32:37",
+"App": "EXCEL",
+"Titolo": "POS cantiere via Roma.docx - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:33:47",
+"Fine": "2027-02-13T11:38:47",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-13T11:38:47",
+"Fine": "2027-02-13T11:43:47",
+"App": "chrome",
+"Titolo": "LinkedIn - Safetia - Google Chrome",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-13T11:43:47",
+"Fine": "2027-02-13T11:44:12",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:45:22",
+"Fine": "2027-02-13T11:46:02",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:46:02",
+"Fine": "2027-02-13T11:51:02",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\Download\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:51:32",
+"Fine": "2027-02-13T11:51:57",
+"App": "msedge",
+"Titolo": "YouTube - Video divertenti - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:52:02",
+"Fine": "2027-02-13T11:57:02",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:57:12",
+"Fine": "2027-02-13T11:58:42",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:59:12",
+"Fine": "2027-02-13T11:59:52",
+"App": "AcroRd32",
+"Titolo": "POS cantiere via Roma.docx - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Officina Verdi snc\\Verbali\\Attestati Officina Verdi snc.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:59:52",
+"Fine": "2027-02-13T12:00:07",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:06:47",
+"Fine": "2027-02-13T12:06:50",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-13T12:06:50",
+"Fine": "2027-02-13T12:06:55",
+"App": "explorer",
+"Titolo": "ROSSI COSTRUZIONI SRL",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\ROSSI COSTRUZIONI SRL\\Documenti\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:06:55",
+"Fine": "2027-02-13T12:07:35",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:07:35",
+"Fine": "2027-02-13T12:07:43",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:07:53",
+"Fine": "2027-02-13T12:08:33",
+"App": "EXCEL",
+"Titolo": "Relazione rumore SOCIETA' AGRICOLA Le Vigne.docx - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SOCIETA' AGRICOLA Le Vigne\\Preventivi\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:08:33",
+"Fine": "2027-02-13T12:08:36",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:08:36",
+"Fine": "2027-02-13T12:09:16",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:15:56",
+"Fine": "2027-02-13T12:17:26",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo SAFETIA SRL - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:17:31",
+"Fine": "2027-02-13T12:17:36",
+"App": "WINWORD",
+"Titolo": "Verbale sopralluogo Ferri & Figli S.A.S..pdf - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:18:46",
+"Fine": "2027-02-13T12:18:54",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:19:04",
+"Fine": "2027-02-13T12:49:04",
+"App": "AcroRd32",
+"Titolo": "Registro presenze corso antincendio.xlsx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:49:09",
+"Fine": "2027-02-13T12:49:34",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T13:09:34",
+"Fine": "2027-02-13T13:09:37",
+"App": "AcroRd32",
+"Titolo": "Registro presenze corso antincendio.xlsx - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Ferri & Figli S.A.S.\\Download\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T13:10:47",
+"Fine": "2027-02-13T13:15:47",
+"App": "chrome",
+"Titolo": "Sky Sport news - Google Chrome",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+}
+],
+"Manuali": [
+{
+"Id": "M0",
+"Inizio": "2027-02-13T09:53:13",
+"Fine": "2027-02-13T09:58:13",
+"RS": "Pasticceria Dolce srl",
+"Attivita": "Ricerca su amazon",
+"Documenti": "",
+"Tipo": "Telefonata ricevuta",
+"Percorsi": "",
+"Capo": "NO",
+"Priorita": "",
+"Piano": "P1",
+"Approvata": "",
+"Luogo": ""
+},
+{
+"Id": "M1",
+"Inizio": "2027-02-13T02:04:57",
+"Fine": "2027-02-13T02:19:57",
+"RS": "SOCIETA' AGRICOLA Le Vigne",
+"Attivita": "Ricerca su amazon",
+"Documenti": "",
+"Tipo": "Pausa",
+"Percorsi": "",
+"Capo": "NO",
+"Priorita": "",
+"Piano": "",
+"Approvata": "SI",
+"Luogo": ""
+},
+{
+"Id": "M2",
+"Inizio": "2027-02-12T18:01:05",
+"Fine": "2027-02-12T19:01:05",
+"RS": "",
+"Attivita": "Ricerca su amazon",
+"Documenti": "",
+"Tipo": "Riunione / call",
+"Percorsi": "",
+"Capo": "",
+"Priorita": "C",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+},
+{
+"Id": "M3",
+"Inizio": "2027-02-12T13:54:00",
+"Fine": "2027-02-12T14:54:00",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "Telefonata ricevuta: richiesta preventivo",
+"Documenti": "",
+"Tipo": "Varie",
+"Percorsi": "",
+"Capo": "NO",
+"Priorita": "C",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+}
+],
+"Esclusioni": [
+{
+"Inizio": "2027-02-12T10:48:40",
+"Fine": "2027-02-12T10:49:40"
+},
+{
+"Inizio": "2027-02-13T04:22:18",
+"Fine": "2027-02-13T05:02:18"
+}
+],
+"Piani": [
+{
+"Id": "P0",
+"Priorita": "A",
+"RS": "ROSSI COSTRUZIONI SRL",
+"Attivita": "Pianificata 0",
+"Presunto": "90",
+"Stato": "",
+"Tipo": "Preventivi e offerte"
+},
+{
+"Id": "P1",
+"Priorita": "B",
+"RS": "Studio Neri ss",
+"Attivita": "Pianificata 1",
+"Presunto": "90",
+"Stato": "Da fare",
+"Tipo": "Preventivi e offerte"
+}
+],
+"Max": 10
+},
+"Buonasera,\r\ndi seguito il report delle attività svolte il {Data}.\r\n{Tabella}",
+"Rossi Mario",
+{
+"safetia srl": 3600.0,
+"az. agricola monte bello": 36000.0
+},
+{
+"pasticceria dolce srl": 1.5,
+"officina verdi snc": 40.0,
+"az. agricola monte bello": 1.5
+},
+[
+{
+"DataOra": "2026-11-01T18:00",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-01 Diario del giorno - Rossi",
+"Righe": "0",
+"Allegato": "x.xlsx",
+"Esito": "Bozza aperta"
+}
+]
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-13T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-13T08:41:05",
+"Fine": "2027-02-13T08:42:35",
+"App": "Teams",
+"Titolo": "Riunione con Officina Verdi snc | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:02:35",
+"Fine": "2027-02-13T09:04:05",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:04:05",
+"Fine": "2027-02-13T09:19:05",
+"App": "chrome",
+"Titolo": "Normattiva - Decreto legislativo 81/2008 - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:19:35",
+"Fine": "2027-02-13T09:19:38",
+"App": "Teams",
+"Titolo": "Riunione con Studio Neri ss | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-13T09:39:38",
+"Fine": "2027-02-13T09:54:38",
+"App": "chrome",
+"Titolo": "Sky Sport news - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:54:48",
+"Fine": "2027-02-13T09:56:18",
+"App": "EXCEL",
+"Titolo": "Cartella1 - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Studio Neri ss\\POS\\Slide corso RLS.pptx",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-13T09:56:18",
+"Fine": "2027-02-13T09:56:58",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T09:58:08",
+"Fine": "2027-02-13T10:58:08",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-13T10:58:13",
+"Fine": "2027-02-13T10:58:38",
+"App": "AcroRd32",
+"Titolo": "POS cantiere via Roma.docx - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\Verbali\\DVR Pasticceria Dolce srl.docx",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-13T10:58:43",
+"Fine": "2027-02-13T11:13:43",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:20:23",
+"Fine": "2027-02-13T11:20:48",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T11:20:48",
+"Fine": "2027-02-13T11:50:48",
+"App": "chrome",
+"Titolo": "Corriere della Sera - Google Chrome",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-13T11:50:48",
+"Fine": "2027-02-13T12:20:48",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:20:48",
+"Fine": "2027-02-13T12:20:56",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:20:56",
+"Fine": "2027-02-13T12:21:01",
+"App": "explorer",
+"Titolo": "SOCIETA' AGRICOLA Le Vigne",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:21:01",
+"Fine": "2027-02-13T12:21:04",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Pasticceria Dolce srl.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:22:14",
+"Fine": "2027-02-13T12:27:14",
+"App": "msedge",
+"Titolo": "Corriere della Sera - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-13T12:33:54",
+"Fine": "2027-02-13T12:35:24",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+}
+],
+"Manuali": [],
+"Esclusioni": [],
+"Piani": [
+{
+"Id": "P0",
+"Priorita": "D",
+"RS": "SAFETIA SRL",
+"Attivita": "Pianificata 0",
+"Presunto": "90",
+"Stato": "Da fare",
+"Tipo": "Preventivi e offerte"
+}
+],
+"Max": 5
+},
+"Buonasera,\r\ndi seguito il report delle attività svolte il {Data}.\r\n{Tabella}",
+"Rossi Mario",
+{
+"studio neri ss": 3600.0,
+"societa' agricola le vigne": 7200.5
+},
+{
+"coop. sociale arcobaleno soc. coop. a r.l.": 40.0,
+"safetia srl": 2.0,
+"az. agricola monte bello": 1.5
+},
+[]
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-14T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-14T08:38:51",
+"Fine": "2027-02-14T08:43:51",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T08:50:31",
+"Fine": "2027-02-14T09:50:31",
+"App": "AcroRd32",
+"Titolo": "Planimetria evacuazione.dwg - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-14T09:50:31",
+"Fine": "2027-02-14T10:20:31",
+"App": "explorer",
+"Titolo": "Az. Agricola Monte Bello",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T10:40:31",
+"Fine": "2027-02-14T10:40:36",
+"App": "AcroRd32",
+"Titolo": "Attestati Studio Neri ss.pdf - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Studio Neri ss\\Preventivi\\Relazione rumore Studio Neri ss.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T10:40:36",
+"Fine": "2027-02-14T11:40:36",
+"App": "WINWORD",
+"Titolo": "Relazione rumore SAFETIA SRL.docx - Word",
+"Percorso": "D:\\Lavori\\SAFETIA SRL\\POS\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:00:36",
+"Fine": "2027-02-14T12:00:44",
+"App": "OUTLOOK",
+"Titolo": "I: fattura n. 12 - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:01:14",
+"Fine": "2027-02-14T12:01:29",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:01:29",
+"Fine": "2027-02-14T12:16:29",
+"App": "msedge",
+"Titolo": "webmail: info@ditta-esterna.it - Messaggio - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:16:34",
+"Fine": "2027-02-14T12:16:37",
+"App": "AcroRd32",
+"Titolo": "Preventivo SOCIETA' AGRICOLA Le Vigne rev.2.xlsx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:16:37",
+"Fine": "2027-02-14T12:16:45",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:16:45",
+"Fine": "2027-02-14T12:31:45",
+"App": "WINWORD",
+"Titolo": "appunti.txt - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Alfa Impianti S.R.L.\\Preventivi\\POS cantiere via Roma.docx",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-14T12:31:45",
+"Fine": "2027-02-14T12:32:10",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:32:20",
+"Fine": "2027-02-14T12:32:25",
+"App": "EXCEL",
+"Titolo": "Attestati SOCIETA' AGRICOLA Le Vigne.pdf - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SOCIETA' AGRICOLA Le Vigne\\Verbali\\DVR SOCIETA' AGRICOLA Le Vigne.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:32:35",
+"Fine": "2027-02-14T12:37:35",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T12:38:05",
+"Fine": "2027-02-14T13:38:05",
+"App": "explorer",
+"Titolo": "Az. Agricola Monte Bello",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Az. Agricola Monte Bello\\Corsi\\Verbale sopralluogo Az. Agricola Monte Bello.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T13:38:15",
+"Fine": "2027-02-14T13:38:20",
+"App": "explorer",
+"Titolo": "Studio Neri ss",
+"Percorso": "D:\\Lavori\\Studio Neri ss\\Corsi\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T13:38:50",
+"Fine": "2027-02-14T13:39:30",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Officina Verdi snc\\Verbali\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T13:39:35",
+"Fine": "2027-02-14T14:39:35",
+"App": "EXCEL",
+"Titolo": "appunti.txt - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Officina Verdi snc\\Download\\Verbale sopralluogo Officina Verdi snc.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T14:59:35",
+"Fine": "2027-02-14T14:59:50",
+"App": "chrome",
+"Titolo": "Zoom Meeting - Google Chrome",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-14T15:00:20",
+"Fine": "2027-02-14T15:00:25",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-14T15:07:05",
+"Fine": "2027-02-14T16:07:05",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T16:07:35",
+"Fine": "2027-02-14T16:37:35",
+"App": "Teams",
+"Titolo": "Riunione con Coop. Sociale Arcobaleno SOC. COOP. A R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T16:44:15",
+"Fine": "2027-02-14T16:44:30",
+"App": "AcroRd32",
+"Titolo": "Slide corso RLS.pptx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-14T17:04:30",
+"Fine": "2027-02-14T17:06:00",
+"App": "msedge",
+"Titolo": "meteo.it previsioni - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T17:06:30",
+"Fine": "2027-02-14T17:06:38",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-14T17:26:38",
+"Fine": "2027-02-14T17:28:08",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-14T17:28:38",
+"Fine": "2027-02-14T17:43:38",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-14T18:03:38",
+"Fine": "2027-02-14T18:04:18",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-14T18:04:28",
+"Fine": "2027-02-14T18:05:58",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-14T18:07:08",
+"Fine": "2027-02-14T18:07:48",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-14T18:14:28",
+"Fine": "2027-02-14T18:19:28",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T18:19:28",
+"Fine": "2027-02-14T18:19:36",
+"App": "AcroRd32",
+"Titolo": "Relazione rumore Officina Verdi snc.docx - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Officina Verdi snc\\Documenti\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T18:19:46",
+"Fine": "2027-02-14T18:49:46",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T18:50:56",
+"Fine": "2027-02-14T18:55:56",
+"App": "WINWORD",
+"Titolo": "Slide corso RLS.pptx - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Ferri & Figli S.A.S.\\Verbali\\Attestati Ferri & Figli S.A.S..pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T18:56:01",
+"Fine": "2027-02-14T18:56:04",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Coop. Sociale Arcobaleno SOC. COOP. A R.L..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T18:56:04",
+"Fine": "2027-02-14T18:57:34",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SAFETIA SRL.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T18:57:34",
+"Fine": "2027-02-14T18:57:42",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-14T18:57:42",
+"Fine": "2027-02-14T19:27:42",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-14T19:27:42",
+"Fine": "2027-02-14T19:29:12",
+"App": "EXCEL",
+"Titolo": "Verbale sopralluogo Az. Agricola Monte Bello.pdf - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T19:29:22",
+"Fine": "2027-02-14T19:44:22",
+"App": "EXCEL",
+"Titolo": "Verbale sopralluogo Pasticceria Dolce srl.pdf - Excel",
+"Percorso": "D:\\Lavori\\Pasticceria Dolce srl\\POS\\Preventivo Pasticceria Dolce srl rev.2.xlsx",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-14T19:44:52",
+"Fine": "2027-02-14T19:44:57",
+"App": "OUTLOOK",
+"Titolo": "R: verbale corso - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T19:45:27",
+"Fine": "2027-02-14T19:45:52",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T19:45:52",
+"Fine": "2027-02-14T19:45:55",
+"App": "msedge",
+"Titolo": "Fascicolo sanitario elettronico - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T19:45:55",
+"Fine": "2027-02-14T20:00:55",
+"App": "EXCEL",
+"Titolo": "DVR Pasticceria Dolce srl.docx - Excel",
+"Percorso": "D:\\Lavori\\Pasticceria Dolce srl\\Documenti\\DVR Pasticceria Dolce srl.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T20:01:25",
+"Fine": "2027-02-14T20:01:50",
+"App": "chrome",
+"Titolo": "Normattiva - Decreto legislativo 81/2008 - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T20:01:50",
+"Fine": "2027-02-14T20:02:15",
+"App": "Teams",
+"Titolo": "Riunione con Bianchi S.p.A. | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T20:08:55",
+"Fine": "2027-02-14T20:23:55",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T20:24:25",
+"Fine": "2027-02-14T20:29:25",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T20:29:25",
+"Fine": "2027-02-14T20:34:25",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Studio Neri ss.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T20:41:05",
+"Fine": "2027-02-14T21:11:05",
+"App": "msedge",
+"Titolo": "meteo.it previsioni - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T21:11:05",
+"Fine": "2027-02-14T21:11:45",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-14T21:18:25",
+"Fine": "2027-02-14T21:48:25",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T21:48:35",
+"Fine": "2027-02-14T21:48:38",
+"App": "chrome",
+"Titolo": "Sky Sport news - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T21:48:38",
+"Fine": "2027-02-14T21:48:41",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T21:48:41",
+"Fine": "2027-02-14T21:48:44",
+"App": "explorer",
+"Titolo": "ROSSI COSTRUZIONI SRL",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\ROSSI COSTRUZIONI SRL\\Documenti\\Relazione rumore ROSSI COSTRUZIONI SRL.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T21:48:44",
+"Fine": "2027-02-14T21:49:09",
+"App": "chrome",
+"Titolo": "Facebook - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T21:49:09",
+"Fine": "2027-02-14T22:19:09",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SAFETIA SRL.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:20:19",
+"Fine": "2027-02-14T22:20:27",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:20:27",
+"Fine": "2027-02-14T22:21:57",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Pasticceria Dolce srl.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:21:57",
+"Fine": "2027-02-14T22:23:27",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:23:32",
+"Fine": "2027-02-14T22:23:35",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:23:40",
+"Fine": "2027-02-14T22:25:10",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:26:20",
+"Fine": "2027-02-14T22:26:45",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-14T22:27:55",
+"Fine": "2027-02-14T22:28:35",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Az. Agricola Monte Bello\\Download\\Relazione rumore Az. Agricola Monte Bello.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:35:15",
+"Fine": "2027-02-14T22:35:20",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T22:55:20",
+"Fine": "2027-02-14T23:00:20",
+"App": "WINWORD",
+"Titolo": "Attestati SAFETIA SRL.pdf - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SAFETIA SRL\\Preventivi\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T23:00:50",
+"Fine": "2027-02-14T23:02:20",
+"App": "chrome",
+"Titolo": "Eduplanweb - Anagrafiche aziende - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T23:02:30",
+"Fine": "2027-02-14T23:17:30",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T23:17:30",
+"Fine": "2027-02-14T23:17:38",
+"App": "EXCEL",
+"Titolo": "Preventivo ROSSI COSTRUZIONI SRL rev.2.xlsx - Excel",
+"Percorso": "D:\\Lavori\\ROSSI COSTRUZIONI SRL\\Download\\Planimetria evacuazione.dwg",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T23:17:38",
+"Fine": "2027-02-14T23:47:38",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T23:47:43",
+"Fine": "2027-02-14T23:47:46",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-14T23:54:26",
+"Fine": "2027-02-15T00:09:26",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Studio Neri ss.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T00:09:26",
+"Fine": "2027-02-15T01:09:26",
+"App": "EXCEL",
+"Titolo": "Documento1 - Excel",
+"Percorso": "D:\\Lavori\\Studio Neri ss\\Documenti\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T01:09:26",
+"Fine": "2027-02-15T01:24:26",
+"App": "msedge",
+"Titolo": "Odoo - Preventivi - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T01:24:36",
+"Fine": "2027-02-15T01:24:41",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T01:24:46",
+"Fine": "2027-02-15T01:29:46",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T01:29:46",
+"Fine": "2027-02-15T01:30:11",
+"App": "AcroRd32",
+"Titolo": "Attestati SOCIETA' AGRICOLA Le Vigne.pdf - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SOCIETA' AGRICOLA Le Vigne\\Verbali\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T01:30:11",
+"Fine": "2027-02-15T01:30:26",
+"App": "WINWORD",
+"Titolo": "Relazione rumore Officina Verdi snc.docx - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Officina Verdi snc\\Documenti\\Registro presenze corso antincendio.xlsx",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-15T01:30:26",
+"Fine": "2027-02-15T01:45:26",
+"App": "AcroRd32",
+"Titolo": "DVR Alfa Impianti S.R.L..docx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T01:45:26",
+"Fine": "2027-02-15T02:00:26",
+"App": "msedge",
+"Titolo": "Eduplanweb - Anagrafiche aziende - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T02:00:26",
+"Fine": "2027-02-15T02:01:06",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T02:01:06",
+"Fine": "2027-02-15T02:01:09",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-15T02:01:39",
+"Fine": "2027-02-15T02:03:09",
+"App": "WINWORD",
+"Titolo": "Registro presenze corso antincendio.xlsx - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SOCIETA' AGRICOLA Le Vigne\\POS\\Documento1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T02:23:09",
+"Fine": "2027-02-15T02:23:12",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T02:29:52",
+"Fine": "2027-02-15T03:29:52",
+"App": "chrome",
+"Titolo": "INAIL - Circolare n. 12 - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T03:29:52",
+"Fine": "2027-02-15T03:59:52",
+"App": "msedge",
+"Titolo": "PuntoSicuro - quesiti - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T03:59:52",
+"Fine": "2027-02-15T04:00:32",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T04:00:42",
+"Fine": "2027-02-15T04:30:42",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-15T04:31:52",
+"Fine": "2027-02-15T04:32:32",
+"App": "AcroRd32",
+"Titolo": "appunti.txt - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Ferri & Figli S.A.S.\\Corsi\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T04:32:37",
+"Fine": "2027-02-15T04:33:17",
+"App": "EXCEL",
+"Titolo": "Registro presenze corso antincendio.xlsx - Excel",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SOCIETA' AGRICOLA Le Vigne\\Documenti\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T04:39:57",
+"Fine": "2027-02-15T04:44:57",
+"App": "WINWORD",
+"Titolo": "Relazione rumore SOCIETA' AGRICOLA Le Vigne.docx - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T05:04:57",
+"Fine": "2027-02-15T05:05:00",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T05:05:10",
+"Fine": "2027-02-15T06:05:10",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T06:05:20",
+"Fine": "2027-02-15T06:05:35",
+"App": "AcroRd32",
+"Titolo": "Preventivo Ferri & Figli S.A.S. rev.2.xlsx - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Ferri & Figli S.A.S.\\Documenti\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T06:25:35",
+"Fine": "2027-02-15T06:25:38",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-15T06:26:48",
+"Fine": "2027-02-15T06:26:51",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo SOCIETA' AGRICOLA Le Vigne - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-15T06:28:01",
+"Fine": "2027-02-15T06:28:16",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T06:34:56",
+"Fine": "2027-02-15T06:35:36",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T06:35:36",
+"Fine": "2027-02-15T06:40:36",
+"App": "WINWORD",
+"Titolo": "Cartella1 - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Officina Verdi snc\\Verbali\\DVR Officina Verdi snc.docx",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-15T06:47:16",
+"Fine": "2027-02-15T06:47:41",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T06:47:46",
+"Fine": "2027-02-15T06:47:54",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T06:47:54",
+"Fine": "2027-02-15T06:48:19",
+"App": "WINWORD",
+"Titolo": "Slide corso RLS.pptx - Word",
+"Percorso": "D:\\Lavori\\Bianchi S.p.A.\\DVR\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T06:48:49",
+"Fine": "2027-02-15T07:48:49",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T07:48:49",
+"Fine": "2027-02-15T07:48:54",
+"App": "chrome",
+"Titolo": "PuntoSicuro - quesiti - Google Chrome",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-15T07:49:24",
+"Fine": "2027-02-15T08:04:24",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-15T08:04:54",
+"Fine": "2027-02-15T08:06:24",
+"App": "AcroRd32",
+"Titolo": "DVR Coop. Sociale Arcobaleno SOC. COOP. A R.L..docx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T08:06:24",
+"Fine": "2027-02-15T08:07:54",
+"App": "EXCEL",
+"Titolo": "appunti.txt - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\ROSSI COSTRUZIONI SRL\\DVR\\DVR ROSSI COSTRUZIONI SRL.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T08:08:24",
+"Fine": "2027-02-15T08:09:54",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T08:10:24",
+"Fine": "2027-02-15T08:11:54",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Coop. Sociale Arcobaleno SOC. COOP. A R.L."
+},
+{
+"Inizio": "2027-02-15T08:13:04",
+"Fine": "2027-02-15T08:13:19",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T08:13:24",
+"Fine": "2027-02-15T08:13:27",
+"App": "chrome",
+"Titolo": "Amazon.it : offerte - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T08:33:27",
+"Fine": "2027-02-15T09:33:27",
+"App": "EXCEL",
+"Titolo": "Preventivo Pasticceria Dolce srl rev.2.xlsx - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\Preventivi\\Documento1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:33:37",
+"Fine": "2027-02-15T09:34:17",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:34:17",
+"Fine": "2027-02-15T09:34:20",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:41:00",
+"Fine": "2027-02-15T09:41:08",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:41:08",
+"Fine": "2027-02-15T09:41:11",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:41:21",
+"Fine": "2027-02-15T09:41:36",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:41:36",
+"Fine": "2027-02-15T09:46:36",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-15T09:46:41",
+"Fine": "2027-02-15T09:48:11",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:54:51",
+"Fine": "2027-02-15T10:54:51",
+"App": "explorer",
+"Titolo": "SAFETIA SRL",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SAFETIA SRL\\Download\\Relazione rumore SAFETIA SRL.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T10:54:51",
+"Fine": "2027-02-15T10:54:54",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T11:14:54",
+"Fine": "2027-02-15T11:19:54",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-15T11:20:04",
+"Fine": "2027-02-15T11:25:04",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-15T11:25:09",
+"Fine": "2027-02-15T11:26:39",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-15T11:26:44",
+"Fine": "2027-02-15T11:31:44",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T11:32:54",
+"Fine": "2027-02-15T11:33:09",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria ROSSI COSTRUZIONI SRL.dwg]",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-15T11:53:09",
+"Fine": "2027-02-15T11:53:49",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-15T11:53:54",
+"Fine": "2027-02-15T12:08:54",
+"App": "Teams",
+"Titolo": "Riunione con SAFETIA SRL | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:08:54",
+"Fine": "2027-02-15T12:09:19",
+"App": "Teams",
+"Titolo": "Riunione con Alfa Impianti S.R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:09:19",
+"Fine": "2027-02-15T13:09:19",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T13:09:19",
+"Fine": "2027-02-15T13:09:27",
+"App": "AcroRd32",
+"Titolo": "appunti.txt - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T13:09:27",
+"Fine": "2027-02-15T13:09:42",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SOCIETA' AGRICOLA Le Vigne.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T13:09:42",
+"Fine": "2027-02-15T13:09:50",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T13:09:50",
+"Fine": "2027-02-15T13:09:53",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-15T13:09:58",
+"Fine": "2027-02-15T13:10:03",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+}
+],
+"Manuali": [
+{
+"Id": "M0",
+"Inizio": "2027-02-14T21:18:51",
+"Fine": "2027-02-14T21:23:51",
+"RS": "Ferri & Figli S.A.S.",
+"Attivita": "Ricerca su amazon",
+"Documenti": "",
+"Tipo": "Varie",
+"Percorsi": "",
+"Capo": "NO",
+"Priorita": "",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+},
+{
+"Id": "M1",
+"Inizio": "2027-02-14T19:29:06",
+"Fine": "2027-02-14T19:44:06",
+"RS": "",
+"Attivita": "Pausa pranzo",
+"Documenti": "",
+"Tipo": "Varie",
+"Percorsi": "",
+"Capo": "NO",
+"Priorita": "",
+"Piano": "P1",
+"Approvata": "SI",
+"Luogo": ""
+}
+],
+"Esclusioni": [
+{
+"Inizio": "2027-02-14T17:37:02",
+"Fine": "2027-02-14T17:38:02"
+},
+{
+"Inizio": "2027-02-14T19:39:19",
+"Fine": "2027-02-14T20:19:19"
+}
+],
+"Piani": [
+{
+"Id": "P0",
+"Priorita": "B",
+"RS": "ROSSI COSTRUZIONI SRL",
+"Attivita": "Pianificata 0",
+"Presunto": "30",
+"Stato": "Da fare",
+"Tipo": "Preventivi e offerte"
+}
+],
+"Max": 10
+},
+"Buonasera,\r\ndi seguito il report delle attività svolte il {Data}.\r\n{Tabella}",
+"Rossi Mario",
+{
+"az. agricola monte bello": 3600.0,
+"bianchi s.p.a.": 7200.5
+},
+{
+"az. agricola monte bello": 40.0,
+"pasticceria dolce srl": 1.5,
+"bianchi s.p.a.": 40.0
+},
+[
+{
+"DataOra": "2026-11-01T18:00",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-01 Diario del giorno - Rossi",
+"Righe": "0",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+},
+{
+"DataOra": "2026-11-02T18:01",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-02 Diario del giorno - Rossi",
+"Righe": "1",
+"Allegato": "x.xlsx",
+"Esito": "Bozza aperta"
+},
+{
+"DataOra": "2026-11-03T18:02",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-03 Diario del giorno - Rossi",
+"Righe": "2",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+}
+]
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-15T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-15T08:09:07",
+"Fine": "2027-02-15T09:09:07",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Studio Neri ss.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:09:07",
+"Fine": "2027-02-15T09:39:07",
+"App": "AcroRd32",
+"Titolo": "POS cantiere via Roma.docx - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Az. Agricola Monte Bello\\Verbali\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T09:40:17",
+"Fine": "2027-02-15T10:10:17",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Coop. Sociale Arcobaleno SOC. COOP. A R.L..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T10:30:17",
+"Fine": "2027-02-15T10:30:32",
+"App": "msedge",
+"Titolo": "Sky Sport news - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-15T10:30:42",
+"Fine": "2027-02-15T10:30:50",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T10:30:50",
+"Fine": "2027-02-15T10:35:50",
+"App": "chrome",
+"Titolo": "Zoom Meeting - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T10:35:55",
+"Fine": "2027-02-15T10:35:58",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-15T10:35:58",
+"Fine": "2027-02-15T10:37:28",
+"App": "AcroRd32",
+"Titolo": "POS cantiere via Roma.docx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T10:37:28",
+"Fine": "2027-02-15T10:37:53",
+"App": "WINWORD",
+"Titolo": "DVR Alfa Impianti S.R.L..docx - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T10:37:58",
+"Fine": "2027-02-15T11:37:58",
+"App": "chrome",
+"Titolo": "Fascicolo sanitario elettronico - Google Chrome",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-15T11:38:28",
+"Fine": "2027-02-15T12:08:28",
+"App": "msedge",
+"Titolo": "YouTube - Video divertenti - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:15:08",
+"Fine": "2027-02-15T12:15:48",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Studio Neri ss - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:22:28",
+"Fine": "2027-02-15T12:22:33",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Officina Verdi snc.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:22:43",
+"Fine": "2027-02-15T12:23:23",
+"App": "EXCEL",
+"Titolo": "Attestati Ferri & Figli S.A.S..pdf - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:23:23",
+"Fine": "2027-02-15T12:23:31",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:23:31",
+"Fine": "2027-02-15T12:38:31",
+"App": "Teams",
+"Titolo": "Riunione con Alfa Impianti S.R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:38:31",
+"Fine": "2027-02-15T12:38:34",
+"App": "Teams",
+"Titolo": "Riunione con Alfa Impianti S.R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-15T12:39:44",
+"Fine": "2027-02-15T12:39:49",
+"App": "Teams",
+"Titolo": "Riunione con Az. Agricola Monte Bello | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:39:49",
+"Fine": "2027-02-15T12:40:14",
+"App": "OUTLOOK",
+"Titolo": "Offerta SOCIETA' AGRICOLA Le Vigne - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-15T12:40:14",
+"Fine": "2027-02-15T12:45:14",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T12:46:24",
+"Fine": "2027-02-15T13:46:24",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria ROSSI COSTRUZIONI SRL.dwg]",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-15T13:46:29",
+"Fine": "2027-02-15T14:46:29",
+"App": "chrome",
+"Titolo": "Odoo - Preventivi - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T14:47:39",
+"Fine": "2027-02-15T14:48:04",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-15T14:48:34",
+"Fine": "2027-02-15T14:48:37",
+"App": "msedge",
+"Titolo": "INAIL - Circolare n. 12 - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T14:55:17",
+"Fine": "2027-02-15T15:55:17",
+"App": "WINWORD",
+"Titolo": "Attestati SOCIETA' AGRICOLA Le Vigne.pdf - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SOCIETA' AGRICOLA Le Vigne\\DVR\\Relazione rumore SOCIETA' AGRICOLA Le Vigne.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T15:55:17",
+"Fine": "2027-02-15T16:10:17",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T16:10:17",
+"Fine": "2027-02-15T16:10:32",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T16:10:32",
+"Fine": "2027-02-15T16:25:32",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T16:25:37",
+"Fine": "2027-02-15T17:25:37",
+"App": "msedge",
+"Titolo": "Intesa Sanpaolo home banking - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T17:32:17",
+"Fine": "2027-02-15T17:32:20",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T17:32:20",
+"Fine": "2027-02-15T17:32:45",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SOCIETA' AGRICOLA Le Vigne.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T17:32:55",
+"Fine": "2027-02-15T17:33:03",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Az. Agricola Monte Bello - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-15T17:33:03",
+"Fine": "2027-02-15T17:34:33",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SOCIETA' AGRICOLA Le Vigne.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T17:35:43",
+"Fine": "2027-02-15T17:36:08",
+"App": "WINWORD",
+"Titolo": "Relazione rumore Officina Verdi snc.docx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Officina Verdi snc\\Download\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T17:37:18",
+"Fine": "2027-02-15T17:37:58",
+"App": "chrome",
+"Titolo": "Invitalia bando voucher - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T17:37:58",
+"Fine": "2027-02-15T17:39:28",
+"App": "WINWORD",
+"Titolo": "Relazione rumore SOCIETA' AGRICOLA Le Vigne.docx - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SOCIETA' AGRICOLA Le Vigne\\Documenti\\Verbale sopralluogo SOCIETA' AGRICOLA Le Vigne.pdf",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-15T17:39:28",
+"Fine": "2027-02-15T18:39:28",
+"App": "EXCEL",
+"Titolo": "Registro presenze corso antincendio.xlsx - Excel",
+"Percorso": "D:\\Lavori\\Alfa Impianti S.R.L.\\Corsi\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T18:46:08",
+"Fine": "2027-02-15T18:46:13",
+"App": "AcroRd32",
+"Titolo": "Planimetria evacuazione.dwg - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SAFETIA SRL\\Download\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T18:52:53",
+"Fine": "2027-02-15T18:54:23",
+"App": "explorer",
+"Titolo": "SOCIETA' AGRICOLA Le Vigne",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SOCIETA' AGRICOLA Le Vigne\\POS\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T18:54:28",
+"Fine": "2027-02-15T18:55:08",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Bianchi S.p.A..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T18:55:38",
+"Fine": "2027-02-15T19:10:38",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-15T19:11:48",
+"Fine": "2027-02-15T20:11:48",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T20:12:58",
+"Fine": "2027-02-15T21:12:58",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T21:12:58",
+"Fine": "2027-02-15T21:17:58",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T21:18:28",
+"Fine": "2027-02-15T21:18:53",
+"App": "chrome",
+"Titolo": "Google Meet - riunione con SAFETIA SRL - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T21:18:53",
+"Fine": "2027-02-15T22:18:53",
+"App": "OUTLOOK",
+"Titolo": "Senza titolo - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T22:18:53",
+"Fine": "2027-02-15T22:33:53",
+"App": "WINWORD",
+"Titolo": "Registro presenze corso antincendio.xlsx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\Documenti\\DVR Coop. Sociale Arcobaleno SOC. COOP. A R.L..docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T22:33:53",
+"Fine": "2027-02-15T22:34:33",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T22:34:33",
+"Fine": "2027-02-15T22:49:33",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-15T22:49:38",
+"Fine": "2027-02-15T22:51:08",
+"App": "msedge",
+"Titolo": "Gmail - Posta in arrivo (3) - mario.rossi@gmail.com - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T22:51:08",
+"Fine": "2027-02-15T22:51:16",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Bianchi S.p.A..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T22:52:26",
+"Fine": "2027-02-15T23:07:26",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-15T23:07:36",
+"Fine": "2027-02-15T23:12:36",
+"App": "EXCEL",
+"Titolo": "Cartella1 - Excel",
+"Percorso": "D:\\Lavori\\Az. Agricola Monte Bello\\Verbali\\Registro presenze corso antincendio.xlsx",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-15T23:12:41",
+"Fine": "2027-02-16T00:12:41",
+"App": "explorer",
+"Titolo": "Bianchi S.p.A.",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Bianchi S.p.A.\\Verbali\\Planimetria evacuazione.dwg",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:12:41",
+"Fine": "2027-02-16T00:12:56",
+"App": "chrome",
+"Titolo": "INAIL - Circolare n. 12 - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:13:01",
+"Fine": "2027-02-16T00:13:26",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:13:31",
+"Fine": "2027-02-16T00:13:34",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-16T00:13:34",
+"Fine": "2027-02-16T00:13:39",
+"App": "explorer",
+"Titolo": "Studio Neri ss",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Studio Neri ss\\POS\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:13:39",
+"Fine": "2027-02-16T00:13:47",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:13:47",
+"Fine": "2027-02-16T00:13:52",
+"App": "chrome",
+"Titolo": "Invitalia bando voucher - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:20:32",
+"Fine": "2027-02-16T00:20:57",
+"App": "WINWORD",
+"Titolo": "Preventivo SOCIETA' AGRICOLA Le Vigne rev.2.xlsx - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:40:57",
+"Fine": "2027-02-16T00:41:05",
+"App": "WINWORD",
+"Titolo": "DVR Alfa Impianti S.R.L..docx - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Alfa Impianti S.R.L.\\Emergenza\\Attestati Alfa Impianti S.R.L..pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:41:05",
+"Fine": "2027-02-16T00:42:35",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "D:\\Lavori\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\DVR\\Planimetria evacuazione.dwg",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T00:43:45",
+"Fine": "2027-02-16T00:44:00",
+"App": "WINWORD",
+"Titolo": "POS cantiere via Roma.docx - Word",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-16T00:45:10",
+"Fine": "2027-02-16T00:45:25",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T01:05:25",
+"Fine": "2027-02-16T01:05:28",
+"App": "AcroRd32",
+"Titolo": "appunti.txt - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-16T01:05:38",
+"Fine": "2027-02-16T01:05:41",
+"App": "explorer",
+"Titolo": "Officina Verdi snc",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Officina Verdi snc\\Corsi\\Verbale sopralluogo Officina Verdi snc.pdf",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-16T01:05:41",
+"Fine": "2027-02-16T01:06:06",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-16T01:06:06",
+"Fine": "2027-02-16T01:36:06",
+"App": "Teams",
+"Titolo": "Riunione con ROSSI COSTRUZIONI SRL | Microsoft Teams",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-16T01:36:06",
+"Fine": "2027-02-16T01:36:46",
+"App": "OUTLOOK",
+"Titolo": "R: verbale corso - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T01:43:26",
+"Fine": "2027-02-16T01:43:41",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T01:43:41",
+"Fine": "2027-02-16T02:13:41",
+"App": "AcroRd32",
+"Titolo": "Preventivo Pasticceria Dolce srl rev.2.xlsx - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Pasticceria Dolce srl\\DVR\\Attestati Pasticceria Dolce srl.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T02:14:51",
+"Fine": "2027-02-16T02:19:51",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T02:19:51",
+"Fine": "2027-02-16T02:20:16",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T02:26:56",
+"Fine": "2027-02-16T02:26:59",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-16T02:46:59",
+"Fine": "2027-02-16T02:47:24",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T02:47:24",
+"Fine": "2027-02-16T03:02:24",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:02:54",
+"Fine": "2027-02-16T03:02:57",
+"App": "explorer",
+"Titolo": "Pasticceria Dolce srl",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Pasticceria Dolce srl\\Corsi\\Relazione rumore Pasticceria Dolce srl.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:04:07",
+"Fine": "2027-02-16T03:04:32",
+"App": "explorer",
+"Titolo": "Studio Neri ss",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Studio Neri ss\\Corsi\\Relazione rumore Studio Neri ss.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:05:02",
+"Fine": "2027-02-16T03:05:05",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SAFETIA SRL.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:05:15",
+"Fine": "2027-02-16T03:05:23",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:05:33",
+"Fine": "2027-02-16T03:06:13",
+"App": "msedge",
+"Titolo": "meteo.it previsioni - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:06:18",
+"Fine": "2027-02-16T03:06:58",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:06:58",
+"Fine": "2027-02-16T03:07:38",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:27:38",
+"Fine": "2027-02-16T03:29:08",
+"App": "WINWORD",
+"Titolo": "Preventivo Az. Agricola Monte Bello rev.2.xlsx - Word",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Az. Agricola Monte Bello\\Preventivi\\Planimetria evacuazione.dwg",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-16T03:29:13",
+"Fine": "2027-02-16T03:29:16",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:29:16",
+"Fine": "2027-02-16T03:29:41",
+"App": "EXCEL",
+"Titolo": "Slide corso RLS.pptx - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Ferri & Figli S.A.S.\\Documenti\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:29:41",
+"Fine": "2027-02-16T03:29:46",
+"App": "EXCEL",
+"Titolo": "Relazione rumore SOCIETA' AGRICOLA Le Vigne.docx - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:29:51",
+"Fine": "2027-02-16T03:30:31",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T03:30:41",
+"Fine": "2027-02-16T04:00:41",
+"App": "msedge",
+"Titolo": "Normattiva - Decreto legislativo 81/2008 - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T04:00:41",
+"Fine": "2027-02-16T04:00:49",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T04:07:29",
+"Fine": "2027-02-16T04:37:29",
+"App": "Teams",
+"Titolo": "Riunione con Officina Verdi snc | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T04:37:59",
+"Fine": "2027-02-16T04:39:29",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T04:39:29",
+"Fine": "2027-02-16T05:09:29",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T05:09:39",
+"Fine": "2027-02-16T05:10:19",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T05:16:59",
+"Fine": "2027-02-16T05:17:39",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T05:18:49",
+"Fine": "2027-02-16T05:20:19",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T05:20:49",
+"Fine": "2027-02-16T05:20:54",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T05:27:34",
+"Fine": "2027-02-16T05:27:42",
+"App": "WINWORD",
+"Titolo": "appunti.txt - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T05:47:42",
+"Fine": "2027-02-16T05:52:42",
+"App": "msedge",
+"Titolo": "INAIL - Circolare n. 12 - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-16T05:52:47",
+"Fine": "2027-02-16T05:52:50",
+"App": "chrome",
+"Titolo": "Eduplanweb - Anagrafiche aziende - Google Chrome",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-16T05:53:00",
+"Fine": "2027-02-16T06:23:00",
+"App": "chrome",
+"Titolo": "Facebook - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T06:23:00",
+"Fine": "2027-02-16T06:24:30",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-16T06:44:30",
+"Fine": "2027-02-16T06:44:55",
+"App": "OUTLOOK",
+"Titolo": "Offerta Studio Neri ss - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T06:45:00",
+"Fine": "2027-02-16T07:00:00",
+"App": "chrome",
+"Titolo": "INAIL - Circolare n. 12 - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T07:00:00",
+"Fine": "2027-02-16T07:00:25",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T07:00:55",
+"Fine": "2027-02-16T07:01:35",
+"App": "Teams",
+"Titolo": "Riunione con Bianchi S.p.A. | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-16T07:01:45",
+"Fine": "2027-02-16T08:01:45",
+"App": "WINWORD",
+"Titolo": "Preventivo SOCIETA' AGRICOLA Le Vigne rev.2.xlsx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\SOCIETA' AGRICOLA Le Vigne\\POS\\Attestati SOCIETA' AGRICOLA Le Vigne.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:02:15",
+"Fine": "2027-02-16T08:17:15",
+"App": "WINWORD",
+"Titolo": "Relazione rumore Alfa Impianti S.R.L..docx - Word",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:17:20",
+"Fine": "2027-02-16T08:18:00",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Ferri & Figli S.A.S..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:18:00",
+"Fine": "2027-02-16T08:48:00",
+"App": "EXCEL",
+"Titolo": "appunti.txt - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:48:00",
+"Fine": "2027-02-16T08:48:08",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:48:13",
+"Fine": "2027-02-16T08:53:13",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Officina Verdi snc - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:53:43",
+"Fine": "2027-02-16T08:53:51",
+"App": "chrome",
+"Titolo": "PuntoSicuro - quesiti - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:54:01",
+"Fine": "2027-02-16T08:55:31",
+"App": "chrome",
+"Titolo": "Amazon.it : offerte - Google Chrome",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-16T08:56:41",
+"Fine": "2027-02-16T08:56:46",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-16T09:16:46",
+"Fine": "2027-02-16T09:18:16",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T09:18:26",
+"Fine": "2027-02-16T09:48:26",
+"App": "OUTLOOK",
+"Titolo": "I: fattura n. 12 - Messaggio",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T09:48:26",
+"Fine": "2027-02-16T10:03:26",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-16T10:03:36",
+"Fine": "2027-02-16T10:03:44",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+}
+],
+"Manuali": [
+{
+"Id": "M0",
+"Inizio": "2027-02-16T00:30:25",
+"Fine": "2027-02-16T01:00:25",
+"RS": "ROSSI COSTRUZIONI SRL",
+"Attivita": "Telefonata ricevuta: richiesta preventivo",
+"Documenti": "",
+"Tipo": "Riunione / call",
+"Percorsi": "",
+"Capo": "SI",
+"Priorita": "C",
+"Piano": "P1",
+"Approvata": "",
+"Luogo": ""
+},
+{
+"Id": "M1",
+"Inizio": "2027-02-15T16:09:42",
+"Fine": "2027-02-15T17:09:42",
+"RS": "Bianchi S.p.A.",
+"Attivita": "Telefonata ricevuta: richiesta preventivo",
+"Documenti": "",
+"Tipo": "Telefonata fatta",
+"Percorsi": "",
+"Capo": "",
+"Priorita": "C",
+"Piano": "",
+"Approvata": "SI",
+"Luogo": ""
+},
+{
+"Id": "M2",
+"Inizio": "2027-02-16T07:29:24",
+"Fine": "2027-02-16T07:44:24",
+"RS": "Pasticceria Dolce srl",
+"Attivita": "Pausa pranzo",
+"Documenti": "",
+"Tipo": "Pausa",
+"Percorsi": "",
+"Capo": "SI",
+"Priorita": "",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+}
+],
+"Esclusioni": [
+{
+"Inizio": "2027-02-15T10:11:21",
+"Fine": "2027-02-15T10:51:21"
+}
+],
+"Piani": [
+{
+"Id": "P0",
+"Priorita": "",
+"RS": "SAFETIA SRL",
+"Attivita": "Pianificata 0",
+"Presunto": "30",
+"Stato": "",
+"Tipo": "Preventivi e offerte"
+}
+],
+"Max": 10
+},
+"{Tabella}",
+"Rossi Mario",
+{
+"alfa impianti s.r.l.": 3600.0,
+"safetia srl": 3600.0
+},
+{
+"studio neri ss": 1.5,
+"az. agricola monte bello": 1.5,
+"alfa impianti s.r.l.": 2.0
+},
+[
+{
+"DataOra": "2026-11-01T18:00",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-01 Diario del giorno - Rossi",
+"Righe": "0",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+},
+{
+"DataOra": "2026-11-02T18:01",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-02 Diario del giorno - Rossi",
+"Righe": "1",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+}
+]
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-16T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-16T08:41:13",
+"Fine": "2027-02-16T08:41:21",
+"App": "EXCEL",
+"Titolo": "Verbale sopralluogo SOCIETA' AGRICOLA Le Vigne.pdf - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\SOCIETA' AGRICOLA Le Vigne\\POS\\DVR SOCIETA' AGRICOLA Le Vigne.docx",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-16T08:41:31",
+"Fine": "2027-02-16T08:43:01",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:49:41",
+"Fine": "2027-02-16T08:49:49",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:49:59",
+"Fine": "2027-02-16T08:54:59",
+"App": "AcroRd32",
+"Titolo": "Attestati Coop. Sociale Arcobaleno SOC. COOP. A R.L..pdf - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Coop. Sociale Arcobaleno SOC. COOP. A R.L.\\DVR\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:55:04",
+"Fine": "2027-02-16T08:55:07",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T08:55:07",
+"Fine": "2027-02-16T09:00:07",
+"App": "chrome",
+"Titolo": "Odoo - Preventivi - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T09:20:07",
+"Fine": "2027-02-16T09:20:32",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Studio Neri ss - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-16T09:27:12",
+"Fine": "2027-02-16T10:27:12",
+"App": "EXCEL",
+"Titolo": "Verbale sopralluogo Bianchi S.p.A..pdf - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Bianchi S.p.A.\\Emergenza\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T10:27:12",
+"Fine": "2027-02-16T10:27:27",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T10:34:07",
+"Fine": "2027-02-16T10:34:32",
+"App": "EXCEL",
+"Titolo": "Preventivo Alfa Impianti S.R.L. rev.2.xlsx - Excel",
+"Percorso": "D:\\Lavori\\Alfa Impianti S.R.L.\\Corsi\\POS cantiere via Roma.docx",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-16T10:34:32",
+"Fine": "2027-02-16T10:34:57",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T10:35:07",
+"Fine": "2027-02-16T10:35:32",
+"App": "Teams",
+"Titolo": "Riunione con Ferri & Figli S.A.S. | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T10:35:42",
+"Fine": "2027-02-16T10:37:12",
+"App": "Teams",
+"Titolo": "Riunione con Alfa Impianti S.R.L. | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T10:37:12",
+"Fine": "2027-02-16T10:37:15",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T10:57:15",
+"Fine": "2027-02-16T11:27:15",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-16T11:27:15",
+"Fine": "2027-02-16T11:42:15",
+"App": "AcroRd32",
+"Titolo": "Relazione rumore ROSSI COSTRUZIONI SRL.docx - Adobe Acrobat Reader",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\ROSSI COSTRUZIONI SRL\\Emergenza\\Registro presenze corso antincendio.xlsx",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-16T11:42:45",
+"Fine": "2027-02-16T11:43:10",
+"App": "Teams",
+"Titolo": "Riunione con Az. Agricola Monte Bello | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T11:43:15",
+"Fine": "2027-02-16T11:44:45",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SAFETIA SRL.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T11:51:25",
+"Fine": "2027-02-16T12:21:25",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-16T12:21:25",
+"Fine": "2027-02-16T12:21:30",
+"App": "AcroRd32",
+"Titolo": "Planimetria evacuazione.dwg - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Bianchi S.p.A.\\POS\\POS cantiere via Roma.docx",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-16T12:21:30",
+"Fine": "2027-02-16T12:21:55",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+}
+],
+"Manuali": [
+{
+"Id": "M0",
+"Inizio": "2027-02-16T11:23:28",
+"Fine": "2027-02-16T12:23:28",
+"RS": "SOCIETA' AGRICOLA Le Vigne",
+"Attivita": "Ricerca su amazon",
+"Documenti": "",
+"Tipo": "Telefonata fatta",
+"Percorsi": "",
+"Capo": "SI",
+"Priorita": "",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+},
+{
+"Id": "M1",
+"Inizio": "2027-02-16T10:09:36",
+"Fine": "2027-02-16T10:24:36",
+"RS": "Pasticceria Dolce srl",
+"Attivita": "Pausa pranzo",
+"Documenti": "",
+"Tipo": "Riunione / call",
+"Percorsi": "",
+"Capo": "NO",
+"Priorita": "C",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+},
+{
+"Id": "M2",
+"Inizio": "2027-02-16T08:41:49",
+"Fine": "2027-02-16T09:11:49",
+"RS": "ROSSI COSTRUZIONI SRL",
+"Attivita": "Ricerca su amazon",
+"Documenti": "",
+"Tipo": "Riunione / call",
+"Percorsi": "",
+"Capo": "",
+"Priorita": "A",
+"Piano": "",
+"Approvata": "",
+"Luogo": ""
+}
+],
+"Esclusioni": [
+{
+"Inizio": "2027-02-16T09:16:41",
+"Fine": "2027-02-16T09:56:41"
+},
+{
+"Inizio": "2027-02-16T09:55:57",
+"Fine": "2027-02-16T10:35:57"
+}
+],
+"Piani": [
+{
+"Id": "P0",
+"Priorita": "A",
+"RS": "",
+"Attivita": "Pianificata 0",
+"Presunto": "90",
+"Stato": "",
+"Tipo": "Preventivi e offerte"
+},
+{
+"Id": "P1",
+"Priorita": "B",
+"RS": "SOCIETA' AGRICOLA Le Vigne",
+"Attivita": "Pianificata 1",
+"Presunto": "30",
+"Stato": "Rimandata",
+"Tipo": "Preventivi e offerte"
+},
+{
+"Id": "P2",
+"Priorita": "",
+"RS": "SAFETIA SRL",
+"Attivita": "Pianificata 2",
+"Presunto": "",
+"Stato": "Fatta",
+"Tipo": "Preventivi e offerte"
+}
+],
+"Max": 5
+},
+"Report del {Data} per {nome}\n<b>prova</b> & co.",
+"Rossi Mario",
+{
+"ferri & figli s.a.s.": 36000.0,
+"coop. sociale arcobaleno soc. coop. a r.l.": 3600.0
+},
+{
+"pasticceria dolce srl": 40.0,
+"alfa impianti s.r.l.": 2.0,
+"safetia srl": 40.0
+},
+[
+{
+"DataOra": "2026-11-01T18:00",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-01 Diario del giorno - Rossi",
+"Righe": "0",
+"Allegato": "x.xlsx",
+"Esito": "Errore: Outlook non risponde"
+},
+{
+"DataOra": "2026-11-02T18:01",
+"Mittente": "a@safetia.it",
+"Destinatario": "capo@safetia.it",
+"Oggetto": "2026-11-02 Diario del giorno - Rossi",
+"Righe": "1",
+"Allegato": "x.xlsx",
+"Esito": "Bozza aperta"
+}
+]
+]
+},
+{
+"fn": "Uscite",
+"args": [
+{
+"Giorno": "2027-02-17T00:00:00",
+"Segmenti": [
+{
+"Inizio": "2027-02-17T08:21:50",
+"Fine": "2027-02-17T08:36:50",
+"App": "WINWORD",
+"Titolo": "DVR Az. Agricola Monte Bello.docx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Az. Agricola Monte Bello\\Emergenza\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T08:36:50",
+"Fine": "2027-02-17T08:51:50",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T09:11:50",
+"Fine": "2027-02-17T09:11:55",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T09:18:35",
+"Fine": "2027-02-17T09:18:43",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T09:19:13",
+"Fine": "2027-02-17T09:19:16",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": "Pasticceria Dolce srl"
+},
+{
+"Inizio": "2027-02-17T09:19:16",
+"Fine": "2027-02-17T09:19:24",
+"App": "msedge",
+"Titolo": "Google Meet - riunione con ROSSI COSTRUZIONI SRL - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T09:19:29",
+"Fine": "2027-02-17T09:20:59",
+"App": "EXCEL",
+"Titolo": "Slide corso RLS.pptx - Excel",
+"Percorso": "D:\\Lavori\\SAFETIA SRL\\Documenti\\Registro presenze corso antincendio.xlsx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T09:20:59",
+"Fine": "2027-02-17T09:25:59",
+"App": "AcroRd32",
+"Titolo": "Verbale sopralluogo SAFETIA SRL.pdf - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T09:26:29",
+"Fine": "2027-02-17T09:27:09",
+"App": "EXCEL",
+"Titolo": "Attestati Az. Agricola Monte Bello.pdf - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T09:27:09",
+"Fine": "2027-02-17T10:27:09",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T10:27:14",
+"Fine": "2027-02-17T10:32:14",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-17T10:32:14",
+"Fine": "2027-02-17T11:02:14",
+"App": "OUTLOOK",
+"Titolo": "Offerta Studio Neri ss - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T11:08:54",
+"Fine": "2027-02-17T11:09:09",
+"App": "chrome",
+"Titolo": "webmail: info@ditta-esterna.it - Messaggio - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T11:15:49",
+"Fine": "2027-02-17T11:20:49",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Ferri & Figli S.A.S..dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T11:27:29",
+"Fine": "2027-02-17T12:27:29",
+"App": "msedge",
+"Titolo": "Facebook - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T12:27:29",
+"Fine": "2027-02-17T12:32:29",
+"App": "msedge",
+"Titolo": "LinkedIn - Safetia - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T12:32:39",
+"Fine": "2027-02-17T12:33:19",
+"App": "Teams",
+"Titolo": "Riunione con Ferri & Figli S.A.S. | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T12:33:29",
+"Fine": "2027-02-17T12:33:44",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T12:34:54",
+"Fine": "2027-02-17T12:39:54",
+"App": "msedge",
+"Titolo": "INAIL - Circolare n. 12 - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-17T12:39:54",
+"Fine": "2027-02-17T12:40:02",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T12:41:12",
+"Fine": "2027-02-17T12:41:20",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-17T12:41:20",
+"Fine": "2027-02-17T13:41:20",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T13:41:50",
+"Fine": "2027-02-17T14:41:50",
+"App": "WINWORD",
+"Titolo": "POS cantiere via Roma.docx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Studio Neri ss\\Emergenza\\Planimetria evacuazione.dwg",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T14:42:20",
+"Fine": "2027-02-17T15:12:20",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T15:13:30",
+"Fine": "2027-02-17T15:14:10",
+"App": "EXCEL",
+"Titolo": "DVR Bianchi S.p.A..docx - Excel",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-17T15:15:20",
+"Fine": "2027-02-17T15:30:20",
+"App": "AcroRd32",
+"Titolo": "Preventivo Az. Agricola Monte Bello rev.2.xlsx - Adobe Acrobat Reader",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T15:30:20",
+"Fine": "2027-02-17T15:30:25",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T15:37:05",
+"Fine": "2027-02-17T15:37:30",
+"App": "EXCEL",
+"Titolo": "DVR Pasticceria Dolce srl.docx - Excel",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T15:38:00",
+"Fine": "2027-02-17T16:38:00",
+"App": "WINWORD",
+"Titolo": "Slide corso RLS.pptx - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Officina Verdi snc\\Emergenza\\POS cantiere via Roma.docx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T16:38:30",
+"Fine": "2027-02-17T17:38:30",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T17:45:10",
+"Fine": "2027-02-17T17:45:35",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T18:05:35",
+"Fine": "2027-02-17T18:05:40",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T18:05:40",
+"Fine": "2027-02-17T18:35:40",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "D:\\Lavori\\Studio Neri ss\\Documenti\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T18:36:10",
+"Fine": "2027-02-17T18:36:15",
+"App": "WINWORD",
+"Titolo": "Verbale sopralluogo Studio Neri ss.pdf - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Studio Neri ss\\Documenti\\Verbale sopralluogo Studio Neri ss.pdf",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T18:36:15",
+"Fine": "2027-02-17T18:51:15",
+"App": "OUTLOOK",
+"Titolo": "Offerta SAFETIA SRL - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T18:51:25",
+"Fine": "2027-02-17T18:51:28",
+"App": "chrome",
+"Titolo": "Corriere della Sera - Google Chrome",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T19:11:28",
+"Fine": "2027-02-17T20:11:28",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T20:11:58",
+"Fine": "2027-02-17T20:12:13",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T20:13:23",
+"Fine": "2027-02-17T20:18:23",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T20:19:33",
+"Fine": "2027-02-17T20:24:33",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T20:24:33",
+"Fine": "2027-02-17T20:24:38",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T20:24:43",
+"Fine": "2027-02-17T21:24:43",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T21:24:43",
+"Fine": "2027-02-17T21:24:51",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Studio Neri ss.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T21:25:01",
+"Fine": "2027-02-17T21:25:09",
+"App": "Teams",
+"Titolo": "Chat | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T21:45:09",
+"Fine": "2027-02-17T21:45:12",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T21:45:12",
+"Fine": "2027-02-17T21:45:15",
+"App": "AcroRd32",
+"Titolo": "Slide corso RLS.pptx - Adobe Acrobat Reader",
+"Percorso": "D:\\Lavori\\Officina Verdi snc\\Download\\Slide corso RLS.pptx",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T21:45:45",
+"Fine": "2027-02-17T22:15:45",
+"App": "WINWORD",
+"Titolo": "Attestati SOCIETA' AGRICOLA Le Vigne.pdf - Word",
+"Percorso": "D:\\Lavori\\SOCIETA' AGRICOLA Le Vigne\\Documenti\\DVR SOCIETA' AGRICOLA Le Vigne.docx",
+"Cliente": "SOCIETA' AGRICOLA Le Vigne"
+},
+{
+"Inizio": "2027-02-17T22:15:45",
+"Fine": "2027-02-17T22:20:45",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T22:21:15",
+"Fine": "2027-02-17T22:22:45",
+"App": "explorer",
+"Titolo": "Ferri & Figli S.A.S.",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T22:23:15",
+"Fine": "2027-02-17T22:38:15",
+"App": "OUTLOOK",
+"Titolo": "Offerta SAFETIA SRL - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T22:38:25",
+"Fine": "2027-02-17T22:38:28",
+"App": "Zoom",
+"Titolo": "Zoom Meeting",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T22:38:28",
+"Fine": "2027-02-17T23:38:28",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T23:38:33",
+"Fine": "2027-02-17T23:43:33",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria SAFETIA SRL.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T23:43:33",
+"Fine": "2027-02-17T23:43:58",
+"App": "AcroRd32",
+"Titolo": "Relazione rumore Ferri & Figli S.A.S..docx - Adobe Acrobat Reader",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Ferri & Figli S.A.S.\\Corsi\\Verbale sopralluogo Ferri & Figli S.A.S..pdf",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-17T23:44:03",
+"Fine": "2027-02-17T23:44:18",
+"App": "chrome",
+"Titolo": "Corriere della Sera - Google Chrome",
+"Percorso": "",
+"Cliente": "Az. Agricola Monte Bello"
+},
+{
+"Inizio": "2027-02-17T23:44:18",
+"Fine": "2027-02-17T23:44:23",
+"App": "msedge",
+"Titolo": "Odoo - Preventivi - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-17T23:44:28",
+"Fine": "2027-02-18T00:44:28",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T00:51:08",
+"Fine": "2027-02-18T00:56:08",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-18T01:02:48",
+"Fine": "2027-02-18T01:03:03",
+"App": "OUTLOOK",
+"Titolo": "RE: preventivo Az. Agricola Monte Bello - Messaggio (HTML)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T01:03:03",
+"Fine": "2027-02-18T01:04:33",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T01:05:03",
+"Fine": "2027-02-18T01:05:06",
+"App": "EXCEL",
+"Titolo": "appunti.txt - Excel",
+"Percorso": "",
+"Cliente": "Ferri & Figli S.A.S."
+},
+{
+"Inizio": "2027-02-18T01:05:06",
+"Fine": "2027-02-18T01:05:09",
+"App": "Teams",
+"Titolo": "Riunione con Officina Verdi snc | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T01:25:09",
+"Fine": "2027-02-18T01:55:09",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T01:55:09",
+"Fine": "2027-02-18T01:55:14",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T01:55:14",
+"Fine": "2027-02-18T01:55:29",
+"App": "EXCEL",
+"Titolo": "appunti.txt - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\ROSSI COSTRUZIONI SRL\\DVR\\DVR ROSSI COSTRUZIONI SRL.docx",
+"Cliente": "ROSSI COSTRUZIONI SRL"
+},
+{
+"Inizio": "2027-02-18T01:55:29",
+"Fine": "2027-02-18T02:25:29",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T02:25:59",
+"Fine": "2027-02-18T02:26:14",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": "SAFETIA SRL"
+},
+{
+"Inizio": "2027-02-18T02:26:44",
+"Fine": "2027-02-18T02:26:59",
+"App": "EXCEL",
+"Titolo": "Relazione rumore Bianchi S.p.A..docx - Excel",
+"Percorso": "",
+"Cliente": "Bianchi S.p.A."
+},
+{
+"Inizio": "2027-02-18T02:46:59",
+"Fine": "2027-02-18T03:01:59",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T03:08:39",
+"Fine": "2027-02-18T03:38:39",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T03:38:49",
+"Fine": "2027-02-18T04:08:49",
+"App": "WhatsApp",
+"Titolo": "WhatsApp",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T04:08:54",
+"Fine": "2027-02-18T04:08:57",
+"App": "msedge",
+"Titolo": "Zoom Meeting - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T04:28:57",
+"Fine": "2027-02-18T04:30:27",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T04:50:27",
+"Fine": "2027-02-18T04:51:07",
+"App": "Teams",
+"Titolo": "Riunione con Studio Neri ss | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T04:52:17",
+"Fine": "2027-02-18T04:53:47",
+"App": "OUTLOOK",
+"Titolo": "Offerta Officina Verdi snc - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T04:54:17",
+"Fine": "2027-02-18T04:54:57",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T04:54:57",
+"Fine": "2027-02-18T05:09:57",
+"App": "EXCEL",
+"Titolo": "Slide corso RLS.pptx - Excel",
+"Percorso": "C:\\Users\\Tecnico\\Documents\\Studio Neri ss\\Verbali\\Planimetria evacuazione.dwg",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T05:10:27",
+"Fine": "2027-02-18T05:10:32",
+"App": "",
+"Titolo": "",
+"Percorso": "",
+"Cliente": "Alfa Impianti S.R.L."
+},
+{
+"Inizio": "2027-02-18T05:11:42",
+"Fine": "2027-02-18T05:26:42",
+"App": "OUTLOOK",
+"Titolo": "Offerta ROSSI COSTRUZIONI SRL - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T05:26:42",
+"Fine": "2027-02-18T05:27:07",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T05:27:12",
+"Fine": "2027-02-18T05:27:37",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T05:28:07",
+"Fine": "2027-02-18T05:58:07",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T05:59:17",
+"Fine": "2027-02-18T06:59:17",
+"App": "WINWORD",
+"Titolo": "Preventivo ROSSI COSTRUZIONI SRL rev.2.xlsx - Word",
+"Percorso": "D:\\Lavori\\ROSSI COSTRUZIONI SRL\\DVR\\appunti.txt",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T06:59:27",
+"Fine": "2027-02-18T06:59:32",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T07:06:12",
+"Fine": "2027-02-18T07:06:17",
+"App": "msedge",
+"Titolo": "Sky Sport news - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T07:06:47",
+"Fine": "2027-02-18T07:07:02",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T07:07:02",
+"Fine": "2027-02-18T08:07:02",
+"App": "msedge",
+"Titolo": "Eduplanweb - Anagrafiche aziende - Personale - Microsoft​ Edge",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-18T08:07:32",
+"Fine": "2027-02-18T08:07:40",
+"App": "ScreenSaver",
+"Titolo": "",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T08:08:10",
+"Fine": "2027-02-18T08:08:18",
+"App": "acad",
+"Titolo": "Autodesk AutoCAD - [Planimetria Az. Agricola Monte Bello.dwg]",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T08:09:28",
+"Fine": "2027-02-18T08:09:53",
+"App": "POWERPNT",
+"Titolo": "Slide corso preposti.pptx - PowerPoint",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T08:11:03",
+"Fine": "2027-02-18T08:41:03",
+"App": "Teams",
+"Titolo": "Riunione con Studio Neri ss | Microsoft Teams",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T08:41:33",
+"Fine": "2027-02-18T08:41:36",
+"App": "chrome",
+"Titolo": "Fascicolo sanitario elettronico - Google Chrome",
+"Percorso": "",
+"Cliente": "Officina Verdi snc"
+},
+{
+"Inizio": "2027-02-18T08:42:46",
+"Fine": "2027-02-18T08:43:01",
+"App": "olk",
+"Titolo": "Posta - Outlook",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T08:44:11",
+"Fine": "2027-02-18T09:14:11",
+"App": "OUTLOOK",
+"Titolo": "Offerta Studio Neri ss - Messaggio (Testo normale)",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T09:14:11",
+"Fine": "2027-02-18T09:15:41",
+"App": "notepad",
+"Titolo": "appunti.txt - Blocco note",
+"Percorso": "",
+"Cliente": "Studio Neri ss"
+},
+{
+"Inizio": "2027-02-18T09:16:51",
+"Fine": "2027-02-18T09:46:51",
+"App": "WINWORD",
+"Titolo": "POS cantiere via Roma.docx - Word",
+"Percorso": "D:\\Lavori\\Pasticceria Dolce srl\\POS\\Cartella1",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T09:47:01",
+"Fine": "2027-02-18T10:17:01",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T10:37:01",
+"Fine": "2027-02-18T10:42:01",
+"App": "Calculator",
+"Titolo": "Calcolatrice",
+"Percorso": "",
+"Cliente": ""
+},
+{
+"Inizio": "2027-02-18T10:42:01",
+"Fine": "2027-02-18T11:12:01",
+"App": "WINWORD",
+"Titolo": "Planimetria evacuazione.dwg - Word",
+"Percorso": "D:\\T1 Dropbox\\DOC-SA\\CLIENTI\\Bianchi S.p.A.\\Verbali\\Preventivo Bianchi S.p.A. rev.2.xlsx",
+"Cliente": ""
+}
+],
+"Manuali": [],
+"Esclusioni": [],
+"Piani": [
+{
+"Id": "P0",
+"Priorita": "B",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "Pianificata 0",
+"Presunto": "30",
+"Stato": "",
+"Tipo": "Preventivi e offerte"
+}
+],
+"Max": 5
+},
+"Buonasera,\r\ndi seguito il report delle attività svolte il {Data}.\r\n{Tabella}",
+"Rossi Mario",
+{
+"rossi costruzioni srl": 7200.5,
+"alfa impianti s.r.l.": 3600.0
+},
+{
+"officina verdi snc": 1.5,
+"az. agricola monte bello": 40.0,
+"bianchi s.p.a.": 1.5
+},
+[]
+]
+},
+{
+"fn": "Registro",
+"args": [
+[
+{
+"Data": "2026-11-01",
+"Priorita": "",
+"OraInizio": "14:00:00",
+"OraFine": "18:00:00",
+"Secondi": "3754",
+"Tipo": "Varie",
+"RS": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-02",
+"Priorita": "C",
+"OraInizio": "17:55:00",
+"OraFine": "18:00:00",
+"Secondi": "1202",
+"Tipo": "Varie",
+"RS": "Officina Verdi snc",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "",
+"OraInizio": "12:36:00",
+"OraFine": "18:00:00",
+"Secondi": "3131",
+"Tipo": "Telefonata fatta",
+"RS": "SOCIETA' AGRICOLA Le Vigne",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-04",
+"Priorita": "A",
+"OraInizio": "08:13:00",
+"OraFine": "18:00:00",
+"Secondi": "4108",
+"Tipo": "Pausa",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "A",
+"OraInizio": "10:58:00",
+"OraFine": "18:00:00",
+"Secondi": "5039",
+"Tipo": "Varie",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "A",
+"OraInizio": "16:22:00",
+"OraFine": "18:00:00",
+"Secondi": "5876",
+"Tipo": "Pausa",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-04",
+"Priorita": "A",
+"OraInizio": "17:44:00",
+"OraFine": "18:00:00",
+"Secondi": "4006",
+"Tipo": "Pausa",
+"RS": "Bianchi S.p.A.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "A",
+"OraInizio": "17:28:00",
+"OraFine": "18:00:00",
+"Secondi": "7966",
+"Tipo": "Telefonata fatta",
+"RS": "SAFETIA SRL",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-02",
+"Priorita": "C",
+"OraInizio": "14:33:00",
+"OraFine": "18:00:00",
+"Secondi": "6753",
+"Tipo": "Telefonata fatta",
+"RS": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "",
+"OraInizio": "12:50:00",
+"OraFine": "18:00:00",
+"Secondi": "2119",
+"Tipo": "Telefonata fatta",
+"RS": "SAFETIA SRL",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-02",
+"Priorita": "",
+"OraInizio": "14:23:00",
+"OraFine": "18:00:00",
+"Secondi": "6403",
+"Tipo": "Varie",
+"RS": "Officina Verdi snc",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "A",
+"OraInizio": "14:00:00",
+"OraFine": "18:00:00",
+"Secondi": "6094",
+"Tipo": "Varie",
+"RS": "Bianchi S.p.A.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+}
+],
+"2026-11-03",
+[
+{
+"Data": "2026-11-03",
+"Priorita": "",
+"OraInizio": "14:00:00",
+"OraFine": "18:00:00",
+"Secondi": "3754",
+"Tipo": "Varie",
+"RS": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "C",
+"OraInizio": "17:55:00",
+"OraFine": "18:00:00",
+"Secondi": "1202",
+"Tipo": "Varie",
+"RS": "Officina Verdi snc",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "",
+"OraInizio": "12:36:00",
+"OraFine": "18:00:00",
+"Secondi": "3131",
+"Tipo": "Telefonata fatta",
+"RS": "SOCIETA' AGRICOLA Le Vigne",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+}
+],
+""
+]
+},
+{
+"fn": "Registro",
+"args": [
+[
+{
+"Data": "2026-11-01",
+"Priorita": "",
+"OraInizio": "14:00:00",
+"OraFine": "18:00:00",
+"Secondi": "3754",
+"Tipo": "Varie",
+"RS": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-02",
+"Priorita": "C",
+"OraInizio": "17:55:00",
+"OraFine": "18:00:00",
+"Secondi": "1202",
+"Tipo": "Varie",
+"RS": "Officina Verdi snc",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "",
+"OraInizio": "12:36:00",
+"OraFine": "18:00:00",
+"Secondi": "3131",
+"Tipo": "Telefonata fatta",
+"RS": "SOCIETA' AGRICOLA Le Vigne",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-04",
+"Priorita": "A",
+"OraInizio": "08:13:00",
+"OraFine": "18:00:00",
+"Secondi": "4108",
+"Tipo": "Pausa",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "A",
+"OraInizio": "10:58:00",
+"OraFine": "18:00:00",
+"Secondi": "5039",
+"Tipo": "Varie",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "A",
+"OraInizio": "16:22:00",
+"OraFine": "18:00:00",
+"Secondi": "5876",
+"Tipo": "Pausa",
+"RS": "Az. Agricola Monte Bello",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-04",
+"Priorita": "A",
+"OraInizio": "17:44:00",
+"OraFine": "18:00:00",
+"Secondi": "4006",
+"Tipo": "Pausa",
+"RS": "Bianchi S.p.A.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "A",
+"OraInizio": "17:28:00",
+"OraFine": "18:00:00",
+"Secondi": "7966",
+"Tipo": "Telefonata fatta",
+"RS": "SAFETIA SRL",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-02",
+"Priorita": "C",
+"OraInizio": "14:33:00",
+"OraFine": "18:00:00",
+"Secondi": "6753",
+"Tipo": "Telefonata fatta",
+"RS": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-01",
+"Priorita": "",
+"OraInizio": "12:50:00",
+"OraFine": "18:00:00",
+"Secondi": "2119",
+"Tipo": "Telefonata fatta",
+"RS": "SAFETIA SRL",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-02",
+"Priorita": "",
+"OraInizio": "14:23:00",
+"OraFine": "18:00:00",
+"Secondi": "6403",
+"Tipo": "Varie",
+"RS": "Officina Verdi snc",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "A",
+"OraInizio": "14:00:00",
+"OraFine": "18:00:00",
+"Secondi": "6094",
+"Tipo": "Varie",
+"RS": "Bianchi S.p.A.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+}
+],
+"2026-11-03",
+[
+{
+"Data": "2026-11-03",
+"Priorita": "",
+"OraInizio": "14:00:00",
+"OraFine": "18:00:00",
+"Secondi": "3754",
+"Tipo": "Varie",
+"RS": "Coop. Sociale Arcobaleno SOC. COOP. A R.L.",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "C",
+"OraInizio": "17:55:00",
+"OraFine": "18:00:00",
+"Secondi": "1202",
+"Tipo": "Varie",
+"RS": "Officina Verdi snc",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+},
+{
+"Data": "2026-11-03",
+"Priorita": "",
+"OraInizio": "12:36:00",
+"OraFine": "18:00:00",
+"Secondi": "3131",
+"Tipo": "Telefonata fatta",
+"RS": "SOCIETA' AGRICOLA Le Vigne",
+"Attivita": "x",
+"Documenti": "",
+"Capo": "NO",
+"Operatore": "Rossi",
+"Esportato": "2026-11-05T18:00",
+"Sessione": ""
+}
+],
+"1"
+]
 }
 ]

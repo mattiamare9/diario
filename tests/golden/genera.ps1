@@ -25,6 +25,31 @@ function Obj($j, [string[]]$date) {
     return [pscustomobject]$o
 }
 
+# funzioni degli output (fuori dalla regione LOGICA), prese per nome dallo script
+function Prendi([string]$nome) {
+    $i = $testo.IndexOf("`nfunction $nome "); if ($i -lt 0) { throw "manca $nome" }
+    $j = $testo.IndexOf("`n}", $i + 1); return $testo.Substring($i, $j + 2 - $i)
+}
+foreach ($n in @('ConvertTo-Html', 'Test-Destinatari', 'Get-HtmlTabellaAttivita', 'Get-Riepiloghi', 'Get-CorpoMail', 'Get-StileRiga', 'New-FogliReport')) {
+    . ([scriptblock]::Create((Prendi $n)))
+}
+$Script:Categorie = Get-Categorie
+$Script:XlsxStili = @{
+    Normale = 0; Intestazione = 1; Titolo = 2; Ora = 3; Durata = 4; Decimali = 5; Intero = 6; Grigio = 7; Corsivo = 8
+    PA = 9; PB = 10; PC = 11; PD = 12; PE = 13; Testo = 14; OraP = 15; DurataP = 16; TestoP = 17; OraT = 18; DurataT = 19; TestoT = 20
+    DecRosso = 21; OreMin = 22; Grassetto = 23; TestoG = 24
+}
+function New-Cella { param($v, [string]$stile = 'Normale') return @{ V = $v; S = $Script:XlsxStili[$stile] } }
+$Script:CultIt = [Globalization.CultureInfo]::GetCultureInfo('it-IT')
+$Script:Revisione = '31'; $Script:DataRev = '2026-11-14T12:22'
+$Script:TestoCopyright = 'Copyright © SAFETIA SRL.'
+$Script:TxtOggetto = @{ Text = '2026-11-02 Diario del giorno - Rossi Mario' }
+$Script:FileLogInvii = 'log'
+function Read-Tabella { param($file, $col, $date) return ,$Script:LogFinto }
+function Get-OreEffettuate { param($g) return $Script:Eff }
+function Get-OrePreventivo { return $Script:Prev }
+function Ht($o) { $h = @{}; foreach ($p in $o.psobject.Properties) { $h[$p.Name] = $p.Value }; return $h }
+
 $regoleAtt = Get-RegoleAttivitaPredefinite
 $regoleRS = @([pscustomobject]@{ Parola = 'vigne'; Valore = 'SOCIETA AGRICOLA LE VIGNE' })
 $apprese = @([pscustomobject]@{ Parola = 'D:\Lavori\Bianchi S.p.A.'; Valore = 'Bianchi SpA' })
@@ -48,6 +73,31 @@ $out = foreach ($c in $casi) {
         'Step' {
             $cor = $(if ($x[0]) { Obj $x[0] @('Inizio', 'Fine') } else { $null })
             Step-Rilevazione $cor (Obj $x[1] @('Ora')) $x[2]
+        }
+        'Legenda' { Get-LegendaTasti }
+        'Destinatari' { Test-Destinatari $x[0] }
+        'Registro' { @{ R = (Update-Registro @($x[0] | ForEach-Object { [pscustomobject](Ht $_) }) $x[1] @($x[2] | ForEach-Object { [pscustomobject](Ht $_) }) $x[3]) } }
+        'Uscite' {
+            $g = $x[0]
+            $interp = foreach ($s in $g.Segmenti) {
+                $i = Get-Interpretazione $s.App $s.Titolo $s.Percorso $regoleAtt $regoleRS $apprese $radici $s.Cliente
+                $ril = [string]$s.App + ': ' + [string]$s.Titolo; if ($ril.Length -gt 120) { $ril = $ril.Substring(0, 120) + '...' }
+                [pscustomobject]@{ Inizio = (D $s.Inizio); Fine = (D $s.Fine); RS = $i.RS; Attivita = $i.Attivita; Chiave = $i.Chiave; Percorso = $s.Percorso; Rilevato = $ril; Categoria = $i.Categoria }
+            }
+            $man = @($g.Manuali | ForEach-Object { Obj $_ @('Inizio', 'Fine') })
+            $esc = @($g.Esclusioni | ForEach-Object { Obj $_ @('Inizio', 'Fine') })
+            $piani = @($g.Piani | ForEach-Object { Obj $_ @() })
+            $rep = Get-ReportGiorno (Merge-Segmenti @($interp)) $man $esc $null
+            $rep.Righe = Compress-Righe $rep.Righe $g.Max
+            $giorno = D $g.Giorno
+            $Script:Imp = @{ TestoMail = $x[1]; SogliaRossa = 65; SogliaVerde = 75 }
+            $Script:PianiVista = Get-PianiCalcolati $piani $rep.Righe
+            $Script:Eff = Ht $x[3]; $Script:Prev = Ht $x[4]
+            $Script:LogFinto = New-Object System.Collections.ArrayList; foreach ($l in @($x[5])) { if ($l) { [void]$Script:LogFinto.Add([pscustomobject](Ht $l)) } }
+            $rp = Get-Riepiloghi $rep.Righe $giorno
+            $corpo = try { Get-CorpoMail $rep.Righe $rep $giorno $x[2] $rp } catch { 'ERRORE: ' + $_.Exception.Message }
+            @{ Corpo = $corpo; Riepiloghi = $rp; Scelte = (Get-HtmlTabellaAttivita $rep.Righe)
+               Fogli = (New-FogliReport $rep.Righe $rep $rp $giorno $x[2] '2026-11-02T18:00' 'C:\Users\x\Desktop\Diario del giorno') }
         }
         'Giornata' {
             $g = $x[0]

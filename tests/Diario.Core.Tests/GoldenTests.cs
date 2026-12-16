@@ -58,6 +58,10 @@ public class GoldenTests
             "NonPertinente" => Controlli.TestoNonPertinente(S(x[0])),
             "Step" => Step(x),
             "Giornata" => Giornata(x[0]!),
+            "Legenda" => Legenda.Tasti(),
+            "Destinatari" => Esportazione.ControllaDestinatari(S(x[0])),
+            "Registro" => new { R = Esportazione.AggiornaRegistro(Mappe(x[0]), S(x[1]), Mappe(x[2]).Select(m => new Dictionary<string, string>(m)), S(x[3])) },
+            "Uscite" => Uscite(x),
             _ => throw new InvalidOperationException(fn),
         };
         var ottenuto = Norm(r);
@@ -79,6 +83,55 @@ public class GoldenTests
         var c = x[1]!;
         var cam = new Campione(D(c["Ora"]), S(c["App"]), S(c["Titolo"]), S(c["Pratica"]), (double)c["InattivoSec"]!);
         return Rilevazione.Passo(cor, cam, (double)x[2]!);
+    }
+
+    static List<Dictionary<string, string>> Mappe(JsonNode? a) =>
+        a is null ? [] : a.AsArray().Select(o => o!.AsObject().ToDictionary(k => k.Key, k => S(k.Value))).ToList();
+
+    static (ReportGiorno Rep, List<Piano> Piani, DateTime Giorno) Giorno(JsonNode g)
+    {
+        var seg = g["Segmenti"]!.AsArray().Select(s => new Segmento
+        {
+            Inizio = D(s!["Inizio"]), Fine = D(s["Fine"]), App = S(s["App"]), Titolo = S(s["Titolo"]), Percorso = S(s["Percorso"]), Cliente = S(s["Cliente"]),
+        }).ToList();
+        var man = g["Manuali"]!.AsArray().Select(m => new Riga
+        {
+            Id = S(m!["Id"]), Inizio = D(m["Inizio"]), Fine = D(m["Fine"]), RS = S(m["RS"]), Attivita = S(m["Attivita"]), Documenti = S(m["Documenti"]),
+            Tipo = S(m["Tipo"]), Percorsi = S(m["Percorsi"]), Capo = S(m["Capo"]), Priorita = S(m["Priorita"]), Piano = S(m["Piano"]),
+            Approvata = S(m["Approvata"]), Luogo = S(m["Luogo"]),
+        }).ToList();
+        var esc = g["Esclusioni"]!.AsArray().Select(e => new Intervallo(D(e!["Inizio"]), D(e["Fine"]))).ToList();
+        var piani = g["Piani"]!.AsArray().Select(p => new Piano
+        {
+            Id = S(p!["Id"]), Priorita = S(p["Priorita"]), RS = S(p["RS"]), Attivita = S(p["Attivita"]), Presunto = S(p["Presunto"]), Stato = S(p["Stato"]), Tipo = S(p["Tipo"]),
+        }).ToList();
+        var interp = new Interprete(Interprete.RegoleAttivitaPredefinite, RegoleRS, Apprese, Radici);
+        var rep = Report.Giorno(Report.UnisciSegmenti(seg.Select(interp.Segmento).ToList()), man, esc, null);
+        rep.Righe = Report.Compatta(rep.Righe, (int)g["Max"]!);
+        return (rep, piani, D(g["Giorno"]));
+    }
+
+    static object Uscite(JsonArray x)
+    {
+        var (rep, piani, giorno) = Giorno(x[0]!);
+        var nome = S(x[2]);
+        var eff = x[3]!.AsObject().ToDictionary(k => k.Key, k => (double)k.Value!);
+        var prev = x[4]!.AsObject().ToDictionary(k => k.Key, k => (double)k.Value!);
+        var log = Mappe(x[5]);
+        var pc = Report.PianiCalcolati(piani, rep.Righe);
+        var intest = new Intestazione("31", "2026-11-14T12:22", S(x[1]), 65, 75, "Copyright © SAFETIA SRL.");
+        var rp = Esportazione.CalcolaRiepiloghi(rep.Righe, eff, prev);
+        string corpo;
+        try { corpo = Esportazione.CorpoMail(rep.Righe, rep, giorno, nome, rp, pc, intest); }
+        catch (InvalidOperationException e) { corpo = "ERRORE: " + e.Message; }
+        return new
+        {
+            Corpo = corpo,
+            Riepiloghi = rp,
+            Scelte = Esportazione.TabellaAttivita(rep.Righe),
+            Fogli = Esportazione.FogliReport(rep.Righe, rep, rp, giorno, nome, "2026-11-02T18:00", @"C:\Users\x\Desktop\Diario del giorno", pc, intest,
+                "2026-11-02 Diario del giorno - Rossi Mario", log),
+        };
     }
 
     static object Giornata(JsonNode g)

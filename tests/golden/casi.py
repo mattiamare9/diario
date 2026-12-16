@@ -140,6 +140,26 @@ def casi():
         cam = {"Ora": iso(ora), "App": R.choice(["WINWORD", "chrome", "LockApp", ""]), "Titolo": R.choice(["T", "U"]),
                "Pratica": R.choice(["", "x"]), "InattivoSec": R.choice([0, 3, 400])}
         add("Step", cor, cam, 300)
+    # output (mail, Excel, registro): aggiunti in fondo per non cambiare i casi precedenti
+    add("Legenda")
+    for t in ["capo@safetia.it", "a@b.it; A@B.IT, c@d", " x@y.com ;;  ", "nome cognome <n@c.it>", "", "u@v.w;z@k.org"]:
+        add("Destinatari", t)
+    testi = ["Buonasera,\r\ndi seguito il report delle attività svolte il {Data}.\r\n{Tabella}",
+             "Ciao {Nome}, righe: {Righe}", "Report del {Data} per {nome}\n<b>prova</b> & co.", "{Tabella}"]
+    for n in range(8):
+        g = giornata(100 + n)
+        eff = {c.lower(): R.choice([3600.0, 7200.5, 36000.0]) for c in R.sample(CLIENTI, 2)}
+        prev = {c.lower(): R.choice([1.5, 2.0, 40.0]) for c in R.sample(CLIENTI, 3)}
+        log = [{"DataOra": "2026-11-0%dT18:0%d" % (k + 1, k), "Mittente": "a@safetia.it", "Destinatario": "capo@safetia.it",
+                "Oggetto": "2026-11-0%d Diario del giorno - Rossi" % (k + 1), "Righe": str(k), "Allegato": "x.xlsx",
+                "Esito": R.choice(["Bozza aperta", "Errore: Outlook non risponde"])} for k in range(R.randint(0, 3))]
+        add("Uscite", g, R.choice(testi), "Rossi Mario", eff, prev, log)
+    reg = [{"Data": "2026-11-0%d" % R.randint(1, 4), "Priorita": R.choice(["", "A", "C"]), "OraInizio": "%02d:%02d:00" % (R.randint(8, 17), R.randint(0, 59)),
+            "OraFine": "18:00:00", "Secondi": str(R.randint(60, 9000)), "Tipo": R.choice(["Varie", "Pausa", "Telefonata fatta"]), "RS": R.choice(CLIENTI),
+            "Attivita": "x", "Documenti": "", "Capo": "NO", "Operatore": "Rossi", "Esportato": "2026-11-05T18:00", "Sessione": R.choice(["", "", "1"])} for _ in range(12)]
+    nuove = [dict(r, Data="2026-11-03", Sessione="") for r in reg[:3]]
+    add("Registro", reg, "2026-11-03", nuove, "")
+    add("Registro", reg, "2026-11-03", nuove, "1")
     return out
 
 

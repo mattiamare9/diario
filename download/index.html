@@ -9,6 +9,13 @@
   :root { color-scheme: light dark; --bg:#f4f4f5; --card:#fff; --fg:#262628; --muted:#5c5c60; --line:#e2e2e4; --brand:#f15b29; --primary:#c8421a; --on:#fff; }
   @media (prefers-color-scheme: dark) { :root { --bg:#18181a; --card:#212123; --fg:#ececee; --muted:#a7a7ad; --line:#2d2d30; --primary:#f15b29; --on:#18181a; } }
   * { box-sizing: border-box; }
+  /* Barra di scorrimento sottile e con il posto sempre riservato: quando compare la pagina non si sposta. */
+  html { scrollbar-gutter: stable; }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgb(128 128 132 / .5) padding-box; border: 2px solid transparent; border-radius: 8px; }
+  ::-webkit-scrollbar-thumb:hover { background-color: rgb(128 128 132 / .85); }
+  @supports not selector(::-webkit-scrollbar) { * { scrollbar-width: thin; scrollbar-color: rgb(128 128 132 / .5) transparent; } }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
   main { max-width:600px; margin:0 auto; padding:48px 20px 64px; display:flex; flex-direction:column; gap:18px; }
   header { display:flex; align-items:center; gap:16px; }
